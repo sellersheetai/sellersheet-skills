@@ -915,6 +915,12 @@
    "db_column": "product_review_page_visits_from_views_promoted",
    "amazon_header": "metric.productReviewPageVisitsFromViewsPromoted",
    "type": "decimal"
+  },
+  {
+   "db_column": "row_digest",
+   "amazon_header": "(infrastructure)",
+   "type": "str",
+   "note": "Internal change-detection digest of the row (binary). Not for analysis; never filter on it."
   }
  ]
 }
