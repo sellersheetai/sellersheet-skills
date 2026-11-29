@@ -11,6 +11,13 @@ Planned for upcoming releases (under review):
 - `listing-refurbish` — FBA ASIN migration
 - `amazon-listing-optimizer` — Multi-market listing optimization
 
+## [0.22.3] — 2026-11-29
+
+### report-data: a digest column on the campaign rollups
+
+- `rpt_ads_campaign_hourly` and `rpt_ads_campaign_daily` list `row_digest`, an internal
+  change-detection digest of each row. It is not data: never select, group or filter on it.
+
 ## [0.22.2] — 2026-11-26
 
 ### Ads negative keywords and targets are read live
