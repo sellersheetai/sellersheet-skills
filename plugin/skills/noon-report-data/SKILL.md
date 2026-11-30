@@ -5,7 +5,7 @@ description_en: "Use to query noon.com report data SellerSheet syncs (rpt_noon_*
 author: SellerSheet AI
 description: >-
   Use to query noon.com report data SellerSheet syncs (rpt_noon_* tables): orders, finance transactions, FBN inventory aging, views and sales, catalog prices/stock/live status, FBN catalog. Not Amazon data (report-data). 中文：noon 订单、noon 财务明细、FBN 库存账龄、noon 商品目录。
-version: 0.22.3
+version: 0.22.4
 metadata: {apis: [data], pattern: Reference}
 ---
 

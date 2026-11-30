@@ -3,7 +3,7 @@ name: fba-inbound
 description_zh: "创建FBA货件、入库计划、补货、分仓、箱标、刷美西仓。"
 description_en: "Use to send stock to Amazon FBA, with or without the FBA sheet: inbound plan, STA, placement and transport…"
 author: SellerSheet AI
-version: 0.22.3
+version: 0.22.4
 metadata: {apis: [fba], pattern: Gate}
 description: >-
   Use to send stock to Amazon FBA, with or without the FBA sheet: inbound plan, STA, placement and transport options, box labels, packing list, tracking, shipment status, cancel, end-to-end "just do it". Not ads (amazon-ads) or noon FBN (fbn-inbound). 中文：创建FBA货件、入库计划、补货、分仓、箱标、刷美西仓。
