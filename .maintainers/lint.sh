@@ -56,9 +56,15 @@ else
     else
       npx -y js-yaml /tmp/ss-fm.yaml >/dev/null 2>&1 || err "$f frontmatter fails STRICT YAML parse (quote it or use >- block scalar)"
     fi
-    # Claude Code truncates listing descriptions at ~1536 chars — warn, don't fail
-    dlen=$(awk '/^---$/{c++; next} c==1 && /^description:/{f=1} c==1 && f{print}' "$f" | wc -c | tr -d " ")
-    [[ "$dlen" -le 1700 ]] || log "WARN: $f description ~${dlen} chars — Claude Code truncates the listing at 1536"
+    # A long description pushes skills out of Claude's skill list (the listing shares one
+    # budget across every installed skill). Refuse more than 400 characters of the
+    # YAML-parsed description string.
+    if [[ "$YAML_CMD" == "py" ]]; then
+      dlen=$(python3 -c "import yaml; print(len(str((yaml.safe_load(open('/tmp/ss-fm.yaml')) or {}).get('description') or '')))" 2>/dev/null || echo 0)
+    else
+      dlen=$(npx -y js-yaml /tmp/ss-fm.yaml 2>/dev/null | jq -r '(.description // "") | length' 2>/dev/null || echo 0)
+    fi
+    [[ "$dlen" -le 400 ]] || err "$f description is ${dlen} characters — the limit is 400"
   done
 fi
 

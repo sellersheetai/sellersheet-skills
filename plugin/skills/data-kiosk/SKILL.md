@@ -1,11 +1,10 @@
 ---
 name: data-kiosk
-description_zh: "Data Kiosk、GraphQL 查询、销售与流量数据、经济性数据（费用、成本、利润）、Vendor 分析。"
-description_en: "Use when authoring or running an Amazon SP-API Data Kiosk GraphQL query — Sales & Traffic (by date / by ASIN…"
+description_zh: "Data Kiosk、GraphQL 查询、经济性数据、利润。"
+description_en: "Use to write or run an Amazon Data Kiosk GraphQL query (Sales & Traffic, Economics fees/margin, Vendor…"
 author: SellerSheet AI
 description: >-
-  Use when authoring or running an Amazon SP-API Data Kiosk GraphQL query — Sales & Traffic (by date / by ASIN / trends), Economics (per-unit fees, cost, margin, preview, simulation), or Vendor Analytics (manufacturing/sourcing view). Provides the exact versioned root query type, dataset fields, required arguments, enums (DateGranularity/AsinGranularity), and per-field @resultRetention so you write a valid query instead of guessing. Do NOT use for the synced rpt_dk_* warehouse — use report-data instead.
-  中文触发词：Data Kiosk、GraphQL 查询、销售与流量数据、经济性数据（费用、成本、利润）、Vendor 分析。
+  Use to write or run an Amazon Data Kiosk GraphQL query (Sales & Traffic, Economics fees/margin, Vendor Analytics): root query type, fields, arguments, enums, retention. Synced rpt_dk_* data: report-data. 中文：Data Kiosk、GraphQL 查询、经济性数据、利润。
 version: 0.22.3
 metadata: {apis: [data_kiosk], pattern: Reference}
 ---

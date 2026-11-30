@@ -1,11 +1,10 @@
 ---
 name: sellersheet-shared
-description_zh: "所有 SellerSheet 技能的公共约定（MCP 预检、店铺引用格式、响应契约、语言规则、故障排查），运行本套件任一技能前先读本文件。"
-description_en: "Common conventions for ALL SellerSheet skills — read this FIRST when running any other skill from this bundle…"
+description_zh: "SellerSheet 技能公共约定、MCP 预检、店铺引用。"
+description_en: "Shared preflight for every SellerSheet skill: get_user_context, store refs (store-CC), relaying notification…"
 author: SellerSheet AI
 description: >-
-  Common conventions for ALL SellerSheet skills — read this FIRST when running any other skill from this bundle (sellersheet-sheets, sellersheet-dashboard, report-data, amazon-ads, amazon-report, data-kiosk, noon-report-data, image-gen, aplus-content, fba-inbound, fbn-inbound). Contains the MCP preflight protocol (get_user_context → version check → canUseMcp), store reference rules (name-country format, multi-marketplace stores), the MCP response contract (always relay notification.message + human_action), and setup/troubleshooting. Not a standalone skill — it has no workflows of its own. Do NOT use this file to perform a task directly — load the domain skill (amazon-ads, fba-inbound, report-data, sellersheet-sheets, …) for that.
-  中文说明：所有 SellerSheet 技能的公共约定（MCP 预检、店铺引用格式、响应契约、语言规则、故障排查），运行本套件任一技能前先读本文件。
+  Shared preflight for every SellerSheet skill: get_user_context, store refs (store-CC), relaying notification and human_action, setup and troubleshooting. Read it alongside a domain skill; it performs no task by itself. 中文：SellerSheet 技能公共约定、MCP 预检、店铺引用。
 version: 0.22.3
 metadata: {apis: [], pattern: Reference}
 ---

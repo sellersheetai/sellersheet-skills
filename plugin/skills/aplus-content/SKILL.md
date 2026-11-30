@@ -1,18 +1,12 @@
 ---
 name: aplus-content
-description_zh: "A+内容、创建A+、高级A+、品牌故事、更新A+、哪些ASIN有A+、关联ASIN、提交A+审核、下架A+、A+被拒、A+校验报错。"
-description_en: "Use when managing Amazon A+ Content for a store — audit what is live, create Basic or Premium A+ or a Brand…"
+description_zh: "A+内容、创建A+、品牌故事、关联ASIN、A+被拒。"
+description_en: "Use to manage Amazon A+ Content documents: audit what is live, create Basic/Premium A+ or Brand Story,…"
 author: SellerSheet AI
 version: 0.22.3
 metadata: {apis: [aplus], pattern: Gate}
 description: >-
-  Use when managing Amazon A+ Content for a store — audit what is live, create Basic or Premium
-  A+ or a Brand Story, update live content, link or remove ASINs, submit for approval, take
-  content down, or fix an A+ error. Triggers: "A+ content", "create A+", "Premium A+", "Brand
-  Story", "update my A+", "which ASINs have A+", "link ASINs to A+", "submit A+", "suspend A+",
-  "A+ rejected", "A+ validation error". Do NOT use to generate or edit the images themselves
-  (use image-gen, which also has every module's image sizes) or for listing titles, bullets and
-  attributes. 中文触发词：A+内容、创建A+、高级A+、品牌故事、更新A+、哪些ASIN有A+、关联ASIN、提交A+审核、下架A+、A+被拒、A+校验报错。
+  Use to manage Amazon A+ Content documents: audit what is live, create Basic/Premium A+ or Brand Story, update, link or unlink ASINs, submit, suspend, fix rejections or validation errors. Images themselves: image-gen. 中文：A+内容、创建A+、品牌故事、关联ASIN、A+被拒。
 ---
 
 # A+ Content

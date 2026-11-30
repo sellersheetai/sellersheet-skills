@@ -1,19 +1,12 @@
 ---
 name: fbn-inbound
-description_zh: "noon 入仓、FBN 发货、创建 ASN、加商品到 ASN、封箱、预约送仓时段、重新预约、取消 ASN、noon 货件状态。"
-description_en: "Use when a user wants stock sent into noon's fulfilment centres (FBN, Fulfilled by noon) — \"create a noon…"
+description_zh: "noon 入仓、FBN 发货、创建 ASN、预约送仓时段。"
+description_en: "Use to send stock to noon fulfilment (FBN): create an ASN, eligible SKUs, add items, seal, book or reschedule…"
 author: SellerSheet AI
 version: 0.22.3
 metadata: {apis: [noon], pattern: Gate}
 description: >-
-  Use when a user wants stock sent into noon's fulfilment centres (FBN, Fulfilled by noon) —
-  "create a noon ASN", "FBN inbound shipment", "send stock to noon", "which SKUs can go to FBN",
-  "add items to the ASN", "seal the ASN", "book a noon delivery slot", "reschedule the noon slot",
-  "cancel the ASN", "where is my noon shipment". Runs noon's inbound flow with the SellerSheet MCP
-  tools only — no spreadsheet is read or written during the steps. Do NOT use for Amazon FBA
-  shipments (use fba-inbound) or for noon report data such as orders, finance or FBN inventory
-  aging (use noon-report-data).
-  中文触发词：noon 入仓、FBN 发货、创建 ASN、加商品到 ASN、封箱、预约送仓时段、重新预约、取消 ASN、noon 货件状态。
+  Use to send stock to noon fulfilment (FBN): create an ASN, eligible SKUs, add items, seal, book or reschedule a delivery slot, cancel, track. Not Amazon FBA (fba-inbound) or noon reports (noon-report-data). 中文：noon 入仓、FBN 发货、创建 ASN、预约送仓时段。
 ---
 
 # FBN Inbound (noon)

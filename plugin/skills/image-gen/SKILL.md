@@ -1,20 +1,10 @@
 ---
 name: image-gen
-description_zh: "亚马逊产品图生成、listing 图片优化、主图/副图/套图、A+ 模块图片、学习竞品风格、改色变体图、图片合规检查。"
-description_en: "Use when creating or optimizing Amazon product listing images or A+ module images for a store SKU or a whole…"
+description_zh: "出主图/副图/套图、A+模块图片、学竞品风格、改色变体图。"
+description_en: "Use to create or optimize Amazon listing images or A+ module images for a SKU or variation family: main/hero,…"
 author: SellerSheet AI
 description: >-
-  Use when creating or optimizing Amazon product listing images or A+ module images for a store
-  SKU or a whole variation family — learns mature competitors' image style, generates/recolors
-  product-faithful images with gpt-image-2 via the connected image MCP tools, enforces Amazon
-  main-image compliance, makes every A+ module's images at its size, scores them, builds review
-  previews, and records into the operator's 'Images Generation' Google Sheet. Triggers:
-  "make/optimize listing images", "main/hero image", "A+ images", "A+模块图片", "competitor image
-  style", "出主图/副图/套图", "recolor variants", "image-gen on the row", "学竞品风格生成产品图", "keep
-  this scene / swap my product in". Default provider openai; gated phases (operator approves
-  before spend). Do NOT use to create, publish, update or link A+ content documents (use
-  aplus-content) or for non-Amazon image edits — for that call the MCP image tools directly.
-  中文触发词：亚马逊产品图生成、listing 图片优化、主图/副图/套图、A+ 模块图片、学习竞品风格、改色变体图、图片合规检查。
+  Use to create or optimize Amazon listing images or A+ module images for a SKU or variation family: main/hero, secondary, recolor variants, competitor style, main-image compliance; spend is gated. Not for A+ documents (aplus-content). 中文：出主图/副图/套图、A+模块图片、学竞品风格、改色变体图。
 version: 0.22.3
 metadata: {apis: [image_gen], pattern: Gate}
 ---

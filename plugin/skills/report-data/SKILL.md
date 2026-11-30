@@ -1,11 +1,10 @@
 ---
 name: report-data
-description_zh: "亚马逊报告数据、库存报告、补货需求、订单、退货、结算、搜索词、listing 状态、rpt_ 数据仓库查询、报告同步计划、按需报告下载。"
-description_en: "Use when working with Amazon SP-API reports — querying synced report data, checking sync schedules,…"
+description_zh: "报告数据、库存、订单、结算、搜索词、报告同步。"
+description_en: "Use to query the synced rpt_* warehouse (inventory, orders, returns, settlements, listings, Ads Stream…"
 author: SellerSheet AI
 description: >-
-  Use when working with Amazon SP-API reports — querying synced report data, checking sync schedules, requesting on-demand reports, polling for completion, downloading a finished report document from its presigned URL, or analyzing any report table. Covers inventory, listings, orders, financial and Amazon Ads tables — the hourly Marketing Stream tables and views (rpt_ads_*, v_ads_*; campaign trend, search terms, placement, advertised and purchased products, dayparting); Brand Analytics has no synced table, so request it on-demand (schemas in amazon-report). Do NOT use for noon.com data (use noon-report-data) or when you don't yet know a report's exact schema — read amazon-report or data-kiosk first, then come back here for the sync/poll/download mechanics.
-  中文触发词：亚马逊报告数据、库存报告、补货需求、订单、退货、结算、搜索词、listing 状态、rpt_ 数据仓库查询、报告同步计划、按需报告下载。
+  Use to query the synced rpt_* warehouse (inventory, orders, returns, settlements, listings, Ads Stream rpt_ads_*/v_ads_*) or run on-demand report mechanics: sync schedules, request, poll, download. Not noon (noon-report-data); a report's field schema is in amazon-report/data-kiosk. 中文：报告数据、库存、订单、结算、搜索词、报告同步。
 version: 0.22.3
 metadata: {apis: [data, sp_api_reports], pattern: Pipeline}
 ---

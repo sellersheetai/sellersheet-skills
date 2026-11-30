@@ -1,19 +1,12 @@
 ---
 name: fba-inbound
-description_zh: "创建FBA货件、入库计划、发货到亚马逊、补货、STA表、分仓方案、运输方案、箱标、装箱单、上传物流单号、货件状态、取消计划、刷美西仓（刷仓换低运费）——无论是否使用 SellerSheet FBA 表格。"
-description_en: "Use when a user wants stock sent to Amazon FBA — \"create FBA shipment\", \"inbound plan\", \"send to Amazon\",…"
+description_zh: "创建FBA货件、入库计划、补货、分仓、箱标、刷美西仓。"
+description_en: "Use to send stock to Amazon FBA, with or without the FBA sheet: inbound plan, STA, placement and transport…"
 author: SellerSheet AI
 version: 0.22.3
 metadata: {apis: [fba], pattern: Gate}
 description: >-
-  Use when a user wants stock sent to Amazon FBA — "create FBA shipment", "inbound plan",
-  "send to Amazon", "restock FBA", "STA sheet", "placement options", "transport options",
-  "FBA box labels", "packing list", "upload tracking", "shipment status", "cancel plan",
-  "get a US-West warehouse" — whether or not they use the SellerSheet FBA spreadsheet,
-  including "just do the whole thing" and "pick the cheapest for me" requests. Do NOT use
-  for Amazon Advertising campaigns or budgets (use amazon-ads) or for warehouse-synced
-  inventory/order reporting (use report-data).
-  中文触发词：创建FBA货件、入库计划、发货到亚马逊、补货、STA表、分仓方案、运输方案、箱标、装箱单、上传物流单号、货件状态、取消计划、刷美西仓（刷仓换低运费）——无论是否使用 SellerSheet FBA 表格。
+  Use to send stock to Amazon FBA, with or without the FBA sheet: inbound plan, STA, placement and transport options, box labels, packing list, tracking, shipment status, cancel, end-to-end "just do it". Not ads (amazon-ads) or noon FBN (fbn-inbound). 中文：创建FBA货件、入库计划、补货、分仓、箱标、刷美西仓。
 ---
 
 # FBA Inbound

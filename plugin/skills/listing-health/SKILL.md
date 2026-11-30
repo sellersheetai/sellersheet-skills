@@ -1,18 +1,12 @@
 ---
 name: listing-health
-description_zh: "listing 被抑制、listing 健康检查、商品不可售、搜索不到商品、listing 报错、问题修复优先级、变体异常。"
-description_en: "Use when a seller asks which Amazon listings are suppressed, not buyable or hidden from search; why a listing…"
+description_zh: "listing 被抑制、不可售、搜索不到、listing 报错。"
+description_en: "Use when Amazon listings are suppressed, not buyable, hidden from search or stopped selling, or a variation…"
 author: SellerSheet AI
 version: 0.22.3
 metadata: {apis: [data, listings], pattern: Gate}
 description: >-
-  Use when a seller asks which Amazon listings are suppressed, not buyable or hidden from search; why a
-  listing stopped selling; what a listing issue means and which to fix first; or which variation families
-  have a broken child — "audit my listings", "why is this ASIN suppressed", "fix my listing errors". Counts
-  the store from the warehouse without calling Amazon, confirms live, agrees each fix with the seller,
-  applies it and re-reads. Do NOT use for writing new copy or images (image-gen), for A+ content (aplus-content) or for sales, inventory
-  or ads reporting (report-data, amazon-ads).
-  中文触发词：listing 被抑制、listing 健康检查、商品不可售、搜索不到商品、listing 报错、问题修复优先级、变体异常。
+  Use when Amazon listings are suppressed, not buyable, hidden from search or stopped selling, or a variation child is broken: audit, explain issues, prioritize, fix and re-read. Not new copy/images (image-gen), A+ (aplus-content) or sales reporting (report-data). 中文：listing 被抑制、不可售、搜索不到、listing 报错。
 ---
 
 # Listing health

@@ -31,7 +31,7 @@ import zipfile
 REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 AUTHOR = 'SellerSheet AI'
 DERIVED_KEYS = ('description_zh', 'description_en', 'author')
-ZH_MARKERS = ('中文触发词：', '中文说明：')
+ZH_MARKERS = ('中文触发词：', '中文说明：', '中文：')
 
 # Marketplace copy. Mirrors the MCP listing text the marketing team keeps
 # (positioning: "not another ERP — AI calls Amazon's own APIs; Google Sheets
