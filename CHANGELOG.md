@@ -9,6 +9,13 @@ Planned for upcoming releases (under review):
 - `amazon-api` — Amazon SP-API guide
 - `listing-refurbish` — FBA ASIN migration
 
+## [0.23.1] — 2026-12-04
+
+### amz-listing: bullet length default 170
+
+- The default bullet length is 170 characters (window 140–170), matching SellerSheet's sidebar and Studio.
+  The 100–200 range a seller may set is unchanged.
+
 ## [0.23.0] — 2026-12-04
 
 ### New skill: amz-listing

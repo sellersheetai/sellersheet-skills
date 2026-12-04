@@ -17,7 +17,7 @@ length.
 |---|---|---|---|---|
 | Item name (title) | 75 | 10 | 65–75 | 45–75 |
 | Item highlight | 115 | 20 | 95–115 | 65–125 |
-| Bullet (each of exactly 5) | 200 | 30 | 170–200 | 100–200 |
+| Bullet (each of exactly 5) | 170 | 30 | 140–170 | 100–200 |
 | Description | 1000 | 100 | 900–1000 | 300–1000 |
 | Search terms (`generic_keyword`) | 230–249 characters, Amazon indexes 250 **bytes** | — | — | — |
 
