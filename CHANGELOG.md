@@ -9,6 +9,8 @@ Planned for upcoming releases (under review):
 - `amazon-api` — Amazon SP-API guide
 - `listing-refurbish` — FBA ASIN migration
 
+## [0.23.0] — 2026-12-04
+
 ### New skill: amz-listing
 
 - `amz-listing` writes a new Amazon listing or rewrites a live one, from facts marked given, read or assumed;
