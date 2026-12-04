@@ -5,7 +5,7 @@ description_en: "Use to build or refresh a multi-tab Amazon operator dashboard i
 author: SellerSheet AI
 description: >-
   Use to build or refresh a multi-tab Amazon operator dashboard in Google Sheets from rpt_* data: inventory, PPC, account health, listings, profit, returns, buy box, freshness. Not for a one-off report (sellersheet-sheets). 中文：运营看板、亚马逊仪表盘、刷新看板。
-version: 0.22.4
+version: 0.23.0
 metadata: {apis: [sheets, drive, data], pattern: Pipeline}
 ---
 
