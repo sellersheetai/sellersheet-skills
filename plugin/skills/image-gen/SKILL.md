@@ -118,7 +118,10 @@ fixed. Typical: s1 infographic, s2 in-use/lifestyle, s3 scale/fit, s4 material/d
 ## Phase 4 — Family recolor (fan-out)
 Recolor the confirmed master set to every other child color. One **row per child SKU**; image goes
 in that slot's V1. Use each child's REAL color photo as the 2nd input (color reference only) +
-explicit hex; keep all text/scene/layout identical. Recoloring a black master tends to lighten —
+explicit hex. Keep the product, composition, text and layout identical. **The scene follows the colour:** in a
+lifestyle or detail slot, adapt the background tone, surface material and light mood so they suit the new colour
+(never a cut-out product dropped on the old backdrop); the s0 main stays pure white, and graphic slots keep their
+brand-kit palette. Recoloring a black master tends to lighten —
 state "deeper/saturated #hex" and add a deepen pass if color_accuracy < 90 (see gotchas). For large
 fan-outs, dispatch one subagent per color with the master slots' **cdn_urls** (see
 `reference/gotchas.md` for the contract); batch ~4–6 jobs at a time. Per color, show a

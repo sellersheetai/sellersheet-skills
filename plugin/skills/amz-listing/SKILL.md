@@ -132,7 +132,10 @@ exact product.
   values a similar listing carries. A value taken from there is Assumed.
 - **Brand Registry**, which A+ needs: `ads_get_brands(store, countryCode)` when the store has Ads access; else ask.
 - **Competitors:** `catalogItems_searchCatalogItems(store, keywords=[2–3 core words], includedData=["summaries",
-  "images","salesRanks"], pageSize=10)`. Known ASINs go in one `identifiers` call (≤ 20).
+  "attributes","images","salesRanks"], pageSize=10)` gives their titles, bullets and images; known ASINs go in one
+  `identifiers` call (≤ 20). Prices: `productPricing_getCompetitivePricing(store, asins=[…])`.
+  - Give the seller each kept competitor's page link (`https://www.amazon.<domain>/dp/<ASIN>`), so they can open
+    it and copy the A+ image URLs they like.
   - Keep at least the top 3 by sales rank, with all their images (every slot, not only the main). Add more
     competitors only when a slot has no strong candidate yet.
   - `image-gen` picks the best per slot from that set, so it does not search again.
@@ -201,7 +204,8 @@ Write each marketplace in its own language.
   - Take back each approved slot's `cdn_url` for step 6.
 - **A+** (needs Brand Registry). Prepare all of it now:
   - `aplus-content` agrees the kind (Basic or Premium) and the modules with the seller, and writes the A+ copy from the
-    Brief.
+    Brief. When the seller pasted one competitor's A+ images in page order, follow that module order, each image
+    mapped to the module that fits its job (`aplus-content` `reference/modules-guide.md`).
   - Premium eligibility is only known when Amazon checks it at create. If the brand has no Premium document yet
     (`aplusContent_searchContentDocuments`, badge `PREMIUM`), say so before its images are paid for, and offer Basic.
   - `image-gen` Phase 6 makes the module images from the seller's A+ reference URLs. They are uploaded to Amazon
