@@ -1,8 +1,9 @@
 # The gallery slot plan
 
 You write the plan. `image-gen` makes the images: it owns the slots, the reference modes, compliance and the
-Images Generation sheet. Hand it this table with the Listing Brief, the seller's real photos and the competitor
-image URLs from research.
+Images Generation sheet. Hand it this table with the Listing Brief, the seller's real photos and every image of
+the top competitors from research (all slots). `image-gen` picks the best candidate per slot and reverse-prompts
+only those.
 
 ```
 slot | buyer question it answers | what it shows | callouts | facts it uses | held
@@ -31,12 +32,13 @@ s3   | will it fit               | the product beside a hand, with dimensions | 
   - No added text, logos, props or people. Some categories allow more: `image-gen` knows the exceptions.
   - The label printed on the product stays exactly as it is.
 - **Inputs.** The seller's photos are the product truth for every slot. A competitor image guides only look,
-  composition and lighting.
+  composition and lighting: never its product, text, logo or claims.
 
 ## Gallery versus A+
 
 The gallery answers fast, scannable questions. A+ carries objections, proof and the brand story. Plan them so no image
-appears in both: an A+ module gets its own image at its own size (`image-gen` Phase 6).
+appears in both: an A+ module gets its own image at its own size (`image-gen` Phase 6). A+ references come from
+the seller: image URLs copied from target competitors' A+ or favourite images.
 
 ## Check every image before it is approved
 

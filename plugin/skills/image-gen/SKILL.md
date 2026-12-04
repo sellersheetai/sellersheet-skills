@@ -45,8 +45,9 @@ the 'Images Generation' sheet. The hard-won rules live in `reference/`.
 
 ## Phase 0 — Intake (ALWAYS gate here; ask the operator in plain text)
 **Handed over by [`amz-listing`](../amz-listing/SKILL.md)?** It brings the Listing Brief (the only facts an image
-may show or say), the operator's real photos, a slot plan with callouts, and competitor image URLs. Take those as
-the intake and as Phase 1's references (no second competitor search); start at the Phase 1 gate.
+may show or say), the operator's real photos, a slot plan with callouts, every image of the top competitors, and
+for A+ the operator's reference image URLs. Take those as the intake and as Phase 1's candidates (no second
+competitor search); start at Phase 1's per-slot pick.
 
 Otherwise branch on optimize-existing vs new product:
 - **Optimize existing** → ask for **store + SKU**. Then ask: **do you already have an imitation /
@@ -68,11 +69,14 @@ Setup facts before any spend:
   across marketplaces) so you know every child SKU and which children lack a real color photo.
 
 ## Phase 1 — Learn the style (GATE: show direction before generating)
-Competitor discovery (only if no operator-supplied ref): **prefer a US store** — find **≥3 mature
-US competitors** in-category via `catalogItems_searchCatalogItems(keywords + salesRanks + images)`; take their
-high-res mains. Then:
-- Extract style from each competitor image: read the image (your own vision) + `reverse_prompt`
-  (a small text charge) to derive a structured JSON prompt.
+Competitor discovery (only if no operator-supplied ref and nothing handed over): **prefer a US store** — take
+the top 5–10 in-category competitors by sales rank via `catalogItems_searchCatalogItems(keywords + salesRanks +
+images)`, with **every** image of each (all slots, not only the mains). Then:
+- **Pick the best reference per slot.** Look at all candidates for a slot's job (your own vision) and pick the
+  strongest: it answers that slot's buyer question at a glance, is clean, and stays legible at thumbnail size. Show
+  the picks (one line each on why) — the operator may swap one.
+- Extract style from each pick only: read the image + `reverse_prompt` (a small text charge each) to derive a
+  structured JSON prompt. Never reverse-prompt every candidate.
 - **Compare our current images vs competitors, per slot**, and write concrete gap notes + a
   per-slot optimization suggestion.
 - For each suggestion, build a **direction board** locally so the operator sees the intended look:
@@ -136,7 +140,10 @@ reporting done. Close with a status summary.
 
 ## Phase 6 — A+ images (when the operator wants A+ / Premium A+ / Brand Story images)
 The module list and the document come from the [`aplus-content`](../aplus-content/SKILL.md)
-skill; this phase makes the images. Read `reference/aplus-modules.md` first and size each image
+skill; this phase makes the images. **References:** ask the operator for the A+ image URLs to emulate, copied
+from the target competitors' A+ (right-click → copy image address) or any favourite image (you cannot open
+Amazon's pages for them). `reverse_prompt` each and use it in Style or Blend mode (`reference/reference-modes.md`):
+borrow layout, light and mood, never a competitor's text, logo, claims or product. Read `reference/aplus-modules.md` first and size each image
 from `reference/aplus-image-sizes.md` (desktop and mobile for full-width modules) with
 gpt-image-2 — A+ slots `a1–a5`/`p1–p5` cost the same as any other image. Two options for copy: **bake headlines/labels directly into the image**
 (gpt-image-2 renders them — QA every word), OR keep the image clean and put the copy in Amazon's

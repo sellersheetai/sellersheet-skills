@@ -14,7 +14,11 @@ Planned for upcoming releases (under review):
 - `amz-listing` writes a new Amazon listing or rewrites a live one, from facts marked given, read or assumed;
   it asks only what it cannot infer, lists every assumption before submit, and publishes directly or through
   the Publish Queue sheet. It replaces the planned `listing-optimizer` and `amazon-listing-optimizer`.
-- `image-gen` takes a listing handed over by `amz-listing` without a second competitor search;
+- It prepares the listing, the images and the A+ before anything is published, and publishes the A+ once the new
+  ASIN exists. It writes in a voice, not a spec sheet, and gives each variant its own title and variant bullet.
+  Buyer insights come from the paid report when the balance covers it, else from Amazon's free review endpoints.
+- `image-gen` takes a listing handed over by `amz-listing` without a second competitor search, picks the best
+  reference per slot from every competitor image, and takes A+ references from image URLs the seller copies;
   `aplus-content` claims only the Listing Brief's facts; `listing-health` routes copy writing to `amz-listing`.
 
 ## [0.22.4] — 2026-11-30
