@@ -20,7 +20,7 @@ Other skills do their own parts. Hand the work over, never redo it here:
 
 | Part | Skill | What you hand over |
 |---|---|---|
-| Gallery and A+ images | [`image-gen`](../image-gen/SKILL.md) | the Listing Brief, the seller's real photos, the slot plan, every image of the top competitors, the seller's A+ reference URLs |
+| Gallery and A+ images | [`image-gen`](../image-gen/SKILL.md) | the Listing Brief, the seller's real photos, the slot plan, the images of the top 3+ competitors, the seller's A+ reference URLs |
 | A+ document (Basic, Premium, Brand Story) | [`aplus-content`](../aplus-content/SKILL.md) | the Listing Brief: only its facts may be claimed |
 | Ads | [`amazon-ads`](../amazon-ads/SKILL.md) | the keyword list from step 3 |
 | A suppressed or broken listing | [`listing-health`](../listing-health/SKILL.md) | — |
@@ -133,7 +133,8 @@ exact product.
 - **Brand Registry**, which A+ needs: `ads_get_brands(store, countryCode)` when the store has Ads access; else ask.
 - **Competitors:** `catalogItems_searchCatalogItems(store, keywords=[2–3 core words], includedData=["summaries",
   "images","salesRanks"], pageSize=10)`. Known ASINs go in one `identifiers` call (≤ 20).
-  - Keep the top 5–10 by sales rank, with every image each one carries (all slots, not only the main).
+  - Keep at least the top 3 by sales rank, with all their images (every slot, not only the main). Add more
+    competitors only when a slot has no strong candidate yet.
   - `image-gen` picks the best per slot from that set, so it does not search again.
 - **Buyer insights.** Run them on the seller's ASIN (optimize) or the top competitor (new). The verdicts, strengths,
   return reasons and questions decide what to lead with and what to pre-empt.
@@ -195,7 +196,7 @@ Write each marketplace in its own language.
   for example the main image per colour first and the rest later.
 - **Gallery images.**
   - Write the slot plan (`reference/image-plan.md`).
-  - Run `image-gen` with the Brief, the seller's photos and every competitor image from step 2. It picks the best
+  - Run `image-gen` with the Brief, the seller's photos and the competitor images from step 2. It picks the best
     reference per slot, reverse-prompts only those, runs its own checks and records every image.
   - Take back each approved slot's `cdn_url` for step 6.
 - **A+** (needs Brand Registry). Prepare all of it now:
@@ -260,7 +261,7 @@ Report what went live, the open assumptions, and what was left out and why. Hand
 | GTIN exemption or Brand Registry assumed | ask, or read `ads_get_brands` |
 | An existence search by brand and keywords | check by the seller's GTIN only; no GTIN means a new product |
 | The insights report run on an empty balance | `data.sufficient` first; the free fallback otherwise |
-| Images styled on one competitor's main | every competitor image, the best per slot |
+| Images styled on one competitor's main | the top 3+ competitors' images, the best per slot |
 | The Publish Queue forced on a seller who asked to list directly | the seller's route wins |
 | Copy trimmed to fit a window | rewrite the field whole |
 | A+ started only after the listing is live | prepare it in step 5; publish it once the ASIN exists |

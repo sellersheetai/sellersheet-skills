@@ -45,7 +45,7 @@ the 'Images Generation' sheet. The hard-won rules live in `reference/`.
 
 ## Phase 0 — Intake (ALWAYS gate here; ask the operator in plain text)
 **Handed over by [`amz-listing`](../amz-listing/SKILL.md)?** It brings the Listing Brief (the only facts an image
-may show or say), the operator's real photos, a slot plan with callouts, every image of the top competitors, and
+may show or say), the operator's real photos, a slot plan with callouts, the images of at least the top 3 competitors, and
 for A+ the operator's reference image URLs. Take those as the intake and as Phase 1's candidates (no second
 competitor search); start at Phase 1's per-slot pick.
 
@@ -70,8 +70,9 @@ Setup facts before any spend:
 
 ## Phase 1 — Learn the style (GATE: show direction before generating)
 Competitor discovery (only if no operator-supplied ref and nothing handed over): **prefer a US store** — take
-the top 5–10 in-category competitors by sales rank via `catalogItems_searchCatalogItems(keywords + salesRanks +
-images)`, with **every** image of each (all slots, not only the mains). Then:
+at least the top 3 in-category competitors by sales rank via `catalogItems_searchCatalogItems(keywords + salesRanks +
+images)`, with all their images (every slot, not only the mains); add more only when a slot has no strong
+candidate. Then:
 - **Pick the best reference per slot.** Look at all candidates for a slot's job (your own vision) and pick the
   strongest: it answers that slot's buyer question at a glance, is clean, and stays legible at thumbnail size. Show
   the picks (one line each on why) — the operator may swap one.

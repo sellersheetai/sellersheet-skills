@@ -18,7 +18,8 @@ Planned for upcoming releases (under review):
   ASIN exists. It writes in a voice, not a spec sheet, and gives each variant its own title and variant bullet.
   Buyer insights come from the paid report when the balance covers it, else from Amazon's free review endpoints.
 - `image-gen` takes a listing handed over by `amz-listing` without a second competitor search, picks the best
-  reference per slot from every competitor image, and takes A+ references from image URLs the seller copies;
+  reference per slot from the images of at least the top 3 competitors (more when a slot needs it), and takes A+
+  references from image URLs the seller copies;
   `aplus-content` claims only the Listing Brief's facts; `listing-health` routes copy writing to `amz-listing`.
 
 ## [0.22.4] — 2026-11-30

@@ -1,8 +1,8 @@
 # The gallery slot plan
 
 You write the plan. `image-gen` makes the images: it owns the slots, the reference modes, compliance and the
-Images Generation sheet. Hand it this table with the Listing Brief, the seller's real photos and every image of
-the top competitors from research (all slots). `image-gen` picks the best candidate per slot and reverse-prompts
+Images Generation sheet. Hand it this table with the Listing Brief, the seller's real photos and the images of at
+least the top 3 competitors from research (all slots). `image-gen` picks the best candidate per slot and reverse-prompts
 only those.
 
 ```
