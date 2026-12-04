@@ -19,7 +19,8 @@ Planned for upcoming releases (under review):
   Buyer insights come from the paid report when the balance covers it, else from Amazon's free review endpoints.
 - `image-gen` takes a listing handed over by `amz-listing` without a second competitor search, picks the best
   reference per slot from the images of at least the top 3 competitors (more when a slot needs it), and takes A+
-  references from image URLs the seller copies;
+  references from image URLs the seller copies; a colour variant's scene follows its colour (background tone,
+  surface, light) while the product, layout and text stay, and the white main stays white;
   `aplus-content` claims only the Listing Brief's facts; `listing-health` routes copy writing to `amz-listing`.
 
 ## [0.22.4] — 2026-11-30
