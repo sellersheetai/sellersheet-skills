@@ -55,6 +55,7 @@ Twelve skills that teach your agent how to use the SellerSheet MCP well. More sk
 | **sellersheet-sheets** | Google Sheets I/O via SellerSheet MCP — reads, writes, formats, builds reports, dashboards, financial models with brand palette + live `SQL()` + image-thumbnail patterns. Self-contained — production-quality conventions for color, number formats, formulas, and layout are inlined. |
 | **sellersheet-dashboard** | Multi-tab operator dashboards with freshness instrumentation, agent insights, status tabs — for inventory, PPC, account health, listings, profit/margin, returns, buy box, cash conversion. Builds on `sellersheet-sheets`. |
 | **report-data** | Amazon SP-API + Ads-API report querying — 40+ `rpt_*` tables and the Ads views in the SellerSheet warehouse (inventory, listings, orders, returns, financial, Amazon Ads from Marketing Stream), sync-schedule monitoring, on-demand report flow (create → poll → download the finished document from its presigned URL). Use for inventory levels, restock needs, search terms, settlements, listing status, and any synced-report question. |
+| **amz-listing** | Write a new Amazon listing or rewrite a live one: product facts with their source (given, read, assumed), title, highlight, bullets, description, search terms, required attributes and variations, the gallery image plan, then publish directly or through the Publish Queue sheet. Every guess is listed for you before anything is submitted. |
 | **listing-health** | Audit a store's Amazon listings: count suppressed, hidden and rejected listings from the warehouse without calling Amazon, fix what costs sales first, confirm live, agree each change with you, apply it and re-read. Also finds variation families with a broken child. |
 | **image-gen** | Amazon listing images + A+ module images via gpt-image-2 — learn mature competitors' image style, generate/recolor product-faithful images, enforce main-image compliance, make every A+ module's images at its size (desktop and mobile), score, and record to the 'Images Generation' sheet. Covers the s0–s8 slot model and OpenAI prompting fundamentals. |
 | **aplus-content** | Amazon A+ Content from audit to publish — Basic and Premium A+ and Brand Story: what is live per ASIN, every module's JSON and limits, dry run, create, link ASINs (a full replacement), submit, update live content, take it down, and what each Amazon error means. |
@@ -72,9 +73,7 @@ Plus **`sellersheet-shared`**, a small companion skill every other skill referen
 
 - `sellersheet` — Amazon business operations orchestrator
 - `amazon-api` — Amazon SP-API guide
-- `listing-optimizer` — Full listing optimization
 - `listing-refurbish` — FBA ASIN migration
-- `amazon-listing-optimizer` — Multi-market listing optimization
 
 These will land in subsequent releases once review completes. Track [CHANGELOG](./CHANGELOG.md) for additions.
 

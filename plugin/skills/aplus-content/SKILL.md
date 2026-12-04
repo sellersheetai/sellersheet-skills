@@ -104,7 +104,9 @@ family (`EBC`), never the tier: the tier is the document's badge.
 
 **Create.**
 1. Check what is live on the ASINs (§0). Agree the kind (§1) and the module list
-   (`reference/modules-guide.md`) with the user.
+   (`reference/modules-guide.md`) with the user. When the listing was written with
+   [`amz-listing`](../amz-listing/SKILL.md), its Listing Brief is the input: A+ claims only its facts,
+   and answers the objections and proof the gallery images leave out (never a gallery image again).
 2. Get the images made at their sizes (`image-gen`), or take the user's. Upload each one
    (`aplusContent_upload_image`), and each video with its thumbnail (`aplusContent_createMedia`).
 3. Write the document from `reference/schema/` and Amazon's limits there (character counts,

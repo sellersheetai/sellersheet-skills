@@ -44,7 +44,11 @@ the 'Images Generation' sheet. The hard-won rules live in `reference/`.
 5. **Mirror the operator's language; lead with the action/decision; quantify (scores).**
 
 ## Phase 0 — Intake (ALWAYS gate here; ask the operator in plain text)
-Branch on optimize-existing vs new product:
+**Handed over by [`amz-listing`](../amz-listing/SKILL.md)?** It brings the Listing Brief (the only facts an image
+may show or say), the operator's real photos, a slot plan with callouts, and competitor image URLs. Take those as
+the intake and as Phase 1's references (no second competitor search); start at the Phase 1 gate.
+
+Otherwise branch on optimize-existing vs new product:
 - **Optimize existing** → ask for **store + SKU**. Then ask: **do you already have an imitation /
   reference image?**
   - YES → ask which mode: borrow its STYLE, or keep its EXACT scene and swap the product in?
