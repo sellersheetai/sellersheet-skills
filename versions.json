@@ -83,6 +83,12 @@
       "description": "noon FBN inbound shipments (ASN) end to end with the MCP tools only — eligible SKUs, create, items, seal, the user's slot pick, schedule, reschedule and cancel — with the same step gates the SellerSheet sheet runs and no spreadsheet during the steps. noon offers the inbound API to global sellers only."
     },
     {
+      "name": "amz-listing",
+      "latest_version": "0.22.4",
+      "path": "plugin/skills/amz-listing",
+      "description": "Write a new Amazon listing or rewrite a live one from facts marked given, read or assumed: title, highlight, bullets, description, search terms, required attributes, variations and the image plan; publish directly or through the Publish Queue sheet, with every assumption listed before submit."
+    },
+    {
       "name": "listing-health",
       "latest_version": "0.22.4",
       "path": "plugin/skills/listing-health",

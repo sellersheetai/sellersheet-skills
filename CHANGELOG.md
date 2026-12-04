@@ -7,9 +7,15 @@ All notable changes to SellerSheet Skills are documented here. Format follows [K
 Planned for upcoming releases (under review):
 - `sellersheet` — Amazon business operations orchestrator
 - `amazon-api` — Amazon SP-API guide
-- `listing-optimizer` — Full agent-orchestrated listing optimization
 - `listing-refurbish` — FBA ASIN migration
-- `amazon-listing-optimizer` — Multi-market listing optimization
+
+### New skill: amz-listing
+
+- `amz-listing` writes a new Amazon listing or rewrites a live one, from facts marked given, read or assumed;
+  it asks only what it cannot infer, lists every assumption before submit, and publishes directly or through
+  the Publish Queue sheet. It replaces the planned `listing-optimizer` and `amazon-listing-optimizer`.
+- `image-gen` takes a listing handed over by `amz-listing` without a second competitor search;
+  `aplus-content` claims only the Listing Brief's facts; `listing-health` routes copy writing to `amz-listing`.
 
 ## [0.22.4] — 2026-11-30
 
