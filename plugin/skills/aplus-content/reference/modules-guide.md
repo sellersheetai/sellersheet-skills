@@ -19,7 +19,7 @@ in the `image-gen` skill's `reference/aplus-image-sizes.md`.
 | Compare your range | `COMPARISON_TABLE` (up to 6 products) | `THREE_COLUMN_COMPARISON`, `COMPARISON_CAROUSEL`, `COMPARISON_SCROLLER` |
 | Answer common questions | — | `FAQ` |
 | Long text | `TEXT`, `PRODUCT_DESCRIPTION` | `TEXT` |
-| Video | — | `VIDEO_TEXT`, `HERO_VIDEO`, `VIDEO_IMAGE_CAROUSEL` (not available through these tools yet) |
+| Video | — | `VIDEO_TEXT`, `HERO_VIDEO`, `VIDEO_IMAGE_CAROUSEL` (the video made with `video-gen`, uploaded with its thumbnail as SKILL.md §2 says) |
 
 Brand Story is its own document (`contentType` `BrandStory`): one `BRAND_STORY_IMAGE_WITH_LOGO`
 as the background, then cards: `BRAND_STORY_ABOUT` (logo and the brand's story),

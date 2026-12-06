@@ -86,7 +86,8 @@ failed upload answers 400 with `errors[]`, one per image: `code` (Amazon's own, 
 `EntityTooLarge` with `proposedSize` and `maxSizeAllowed`), `message`, `url` and `path` (the slot).
 Make or export the image within the limit and send it again. Image URLs must be public.
 
-Video: `aplusContent_createMedia` with `media_type` `VIDEO`, the video's `url` (MP4 or MOV, at most
+Video: make it with [`video-gen`](../video-gen/SKILL.md) (16:9 for a Premium video module), then
+upload it here: `aplusContent_createMedia` with `media_type` `VIDEO`, the video's `url` (MP4 or MOV, at most
 200 MiB) and its thumbnail in `related_media`: `[{associationType: VIDEO_PAIRING, title (three words
 or more), media: {mediaType: IMAGE, url}}]` (the module's preview image size, at most 3 MiB). Use
 `data.mediaId` as `videoMediaId` and `data.relatedMedia[0].media.mediaId` as `imageMediaId`. A new

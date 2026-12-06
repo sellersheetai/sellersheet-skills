@@ -9,6 +9,20 @@ Planned for upcoming releases (under review):
 - `amazon-api` — Amazon SP-API guide
 - `listing-refurbish` — FBA ASIN migration
 
+## [0.24.0] — 2026-12-06
+
+### New skill: video-gen
+
+- `video-gen` makes short product videos with `list_video_options`, `generate_video` and `check_video_job`: pick an
+  option by the supplier's description and tags (e.g. 首帧, 不卡脸, 9:16), write the prompt the way the model makers'
+  own guides recommend (Seedance, Wan, Grok Imagine, MiniMax), poll about every 30 s, download before the video
+  expires 24 h after it is saved, and never resubmit a job that is still processing.
+- It includes a shot plan for an Amazon Premium A+ video: a few short 16:9 shots from text-free first frames, one
+  action and one slow camera move each, the product kept exactly as in the frame.
+- `aplus-content` sends video modules to `video-gen` before uploading the video as A+ media; its module guide no
+  longer says video modules are unavailable. `image-gen` points a video slot's video to `video-gen`.
+- The README lists fifteen skills (the count had fallen behind).
+
 ## [0.23.1] — 2026-12-04
 
 ### amz-listing: bullet length default 170

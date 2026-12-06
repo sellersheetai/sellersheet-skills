@@ -16,7 +16,7 @@ for: `aplus-image-sizes.md`. Ask for each image at its slot's size (`size`, for 
   Brand Story 1464×625 and 463×625): make two images, not one image cropped twice.
 - An image you already have at another shape goes in with a crop of the slot's ratio, at least
   the slot's minimum size (the document's `imageCropSpecification`).
-- A video slot needs a thumbnail image at the slot's size; the video itself is not made here.
+- A video slot needs a thumbnail image at the slot's size; the video itself is made with `video-gen`.
 
 ## Two ways to handle A+ copy
 

@@ -41,6 +41,12 @@
       "description": "Amazon A+ Content from audit to publish — Basic and Premium A+ and Brand Story: what is live per ASIN, every module's JSON and limits, dry run, create, link ASINs, submit, update live content, take it down, and what each Amazon error means."
     },
     {
+      "name": "video-gen",
+      "latest_version": "0.23.1",
+      "path": "plugin/skills/video-gen",
+      "description": "Short AI product videos from product images — pick a video option by the supplier's description, write the prompt each model expects (Seedance, Wan, Grok Imagine, MiniMax), generate, poll and download, plus a shot plan for an Amazon Premium A+ video."
+    },
+    {
       "name": "noon-report-data",
       "latest_version": "0.23.1",
       "path": "plugin/skills/noon-report-data",

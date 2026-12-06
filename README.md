@@ -48,7 +48,7 @@ failed action is refunded.
 
 ## Skills in this bundle
 
-Twelve skills that teach your agent how to use the SellerSheet MCP well. More skills coming after their reviews complete.
+Fifteen skills that teach your agent how to use the SellerSheet MCP well. More skills coming after their reviews complete.
 
 | Skill | What it does |
 |---|---|
@@ -59,6 +59,7 @@ Twelve skills that teach your agent how to use the SellerSheet MCP well. More sk
 | **listing-health** | Audit a store's Amazon listings: count suppressed, hidden and rejected listings from the warehouse without calling Amazon, fix what costs sales first, confirm live, agree each change with you, apply it and re-read. Also finds variation families with a broken child. |
 | **image-gen** | Amazon listing images + A+ module images via gpt-image-2 — learn mature competitors' image style, generate/recolor product-faithful images, enforce main-image compliance, make every A+ module's images at its size (desktop and mobile), score, and record to the 'Images Generation' sheet. Covers the s0–s8 slot model and OpenAI prompting fundamentals. |
 | **aplus-content** | Amazon A+ Content from audit to publish — Basic and Premium A+ and Brand Story: what is live per ASIN, every module's JSON and limits, dry run, create, link ASINs (a full replacement), submit, update live content, take it down, and what each Amazon error means. |
+| **video-gen** | Short AI product videos from your product images: pick a video option by its description, write the prompt each model expects (Seedance, Wan, Grok Imagine, MiniMax), generate, poll and download. Includes a shot plan for an Amazon Premium A+ video; every video is charged only after you approve it. |
 | **noon-report-data** | noon.com (noon Partners) report querying — the 6 `rpt_noon_*` warehouse tables (orders, finance/transactions, FBN inventory aging, product-views & sales, the catalog export with every listing's prices, stock and live status, FBN catalog) for a connected noon store. Covers the store-ref rule, schedules, per-marketplace semantics, and the snapshot-vs-incremental query nuances. |
 | **amazon-ads** | Amazon Advertising (SP, SB, SD) operations — campaigns, ad groups, keywords/targets, bids, budgets, bulk creation, negatives, exports, change history, recommendations. Bundles 35 real Ads Reporting API v3 `createReport` request bodies with authoritative column sets. |
 | **ads-v3-archive** | Temporary, removed on 2026-12-31. Amazon Ads performance for days before 2026-09-01 from the retired Ads Reporting v3 tables: the 19 tables and their columns, the column map to the Marketing Stream names, the attribution windows, and how to split a date range at 2026-09-01. |
