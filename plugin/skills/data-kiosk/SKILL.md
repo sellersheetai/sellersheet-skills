@@ -5,7 +5,7 @@ description_en: "Use to write or run an Amazon Data Kiosk GraphQL query (Sales &
 author: SellerSheet AI
 description: >-
   Use to write or run an Amazon Data Kiosk GraphQL query (Sales & Traffic, Economics fees/margin, Vendor Analytics): root query type, fields, arguments, enums, retention. Synced rpt_dk_* data: report-data. 中文：Data Kiosk、GraphQL 查询、经济性数据、利润。
-version: 0.23.1
+version: 0.24.0
 metadata: {apis: [data_kiosk], pattern: Reference}
 ---
 

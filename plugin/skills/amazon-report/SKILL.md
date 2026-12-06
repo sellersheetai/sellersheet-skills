@@ -5,7 +5,7 @@ description_en: "Use for the schema of an Amazon SP-API on-demand report: Brand 
 author: SellerSheet AI
 description: >-
   Use for the schema of an Amazon SP-API on-demand report: Brand Analytics (search terms, SQP, market basket, repeat purchase), Sales & Traffic, promotions, Vendor, B2B, account health: exact reportType, options and JSON fields. Synced rpt_* data and polling: report-data. 中文：品牌分析报告、搜索查询表现、Vendor 报告、报告字段。
-version: 0.23.1
+version: 0.24.0
 metadata: {apis: [sp_api_reports], pattern: Reference}
 ---
 
