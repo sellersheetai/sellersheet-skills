@@ -3,7 +3,7 @@ name: listing-health
 description_zh: "listing 被抑制、不可售、搜索不到、listing 报错。"
 description_en: "Use when Amazon listings are suppressed, not buyable, hidden from search or stopped selling, or a variation…"
 author: SellerSheet AI
-version: 0.24.1
+version: 0.24.2
 metadata: {apis: [data, listings], pattern: Gate}
 description: >-
   Use when Amazon listings are suppressed, not buyable, hidden from search or stopped selling, or a variation child is broken: audit, explain issues, prioritize, fix and re-read. Not writing copy (amz-listing), images (image-gen), A+ (aplus-content) or sales reporting (report-data). 中文：listing 被抑制、不可售、搜索不到、listing 报错。
