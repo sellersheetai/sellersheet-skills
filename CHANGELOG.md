@@ -9,6 +9,12 @@ Planned for upcoming releases (under review):
 - `amazon-api` — Amazon SP-API guide
 - `listing-refurbish` — FBA ASIN migration
 
+## [0.24.2] — 2026-12-07
+
+### Changed
+- `video-gen`: for MiniMax H3, give `resolution` and `aspect_ratio` and omit `size`; the pixel size is chosen from
+  the sizes `list_video_options` now lists for the option, and a size not listed is refused before any charge.
+
 ## [0.24.1] — 2026-12-06
 
 ### Changed

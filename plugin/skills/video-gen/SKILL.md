@@ -37,12 +37,13 @@ Product images and first frames come from [`image-gen`](../image-gen/SKILL.md); 
      text even when the prompt says "No text".
 3. **Pick an option:** `list_video_options(search=…)`, e.g. `首帧` (first-frame), `图生视频` (image-to-video),
    `不卡脸` (real faces accepted), `9:16`. Choose by the supplier's description and tags; use exactly the seconds,
-   resolutions and number of reference images it states.
+   resolutions and number of reference images it states. An option with `sizes` takes only those pixel sizes, by
+   resolution and aspect ratio.
 
    | Family | Takes | Note |
    |---|---|---|
    | Grok Imagine Video | 1 image, used as the first frame; 5–15 s | the frame is the opening shot: best for animating an approved product photo |
-   | MiniMax H3 | text, images, video or audio references | pass `size` (e.g. `1376x768`, `864x480`); it refuses `resolution`, which then only sets the price |
+   | MiniMax H3 | text, images, video or audio references; 4–15 s; 480p, 768p or 1080p | give `resolution` and `aspect_ratio` and omit `size`: the pixel size is chosen from the option's `sizes` (a size not listed there is refused) |
    | SD 2.0 / 2.5 (Seedance) | up to 9 (2.0) or 30 (2.5) images, plus audio and video references | lengths and ratios vary by option; some are 9:16 only |
    | Wan 3.0 | up to 10 images, 5 videos, 5 audio clips; up to 30 s | |
 
