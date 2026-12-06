@@ -9,6 +9,11 @@ Planned for upcoming releases (under review):
 - `amazon-api` — Amazon SP-API guide
 - `listing-refurbish` — FBA ASIN migration
 
+## [0.24.1] — 2026-12-06
+
+### Changed
+- `video-gen`: poll `check_video_job` every 30 s until the job ends; the skill no longer states a render time.
+
 ## [0.24.0] — 2026-12-06
 
 ### New skill: video-gen

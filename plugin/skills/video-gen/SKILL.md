@@ -48,7 +48,7 @@ Product images and first frames come from [`image-gen`](../image-gen/SKILL.md); 
 
 4. **Generate:** `generate_video(store, sku, prompt, option_id, seconds, resolution, images, aspect_ratio?, size?)`,
    one shot per call.
-5. **Poll** `check_video_job(job_id)` about every 30 s. A 5 s video takes about 2–6 minutes; `processing` is not a
+5. **Poll** `check_video_job(job_id)` every 30 s until it ends; `processing` is not a
    timeout. `done` gives `video_url`; `error` gives `data.error` and a refund: fix the cause, then run it again once.
 6. **Download and check** `video_url` before `expires_at`: the product matches the frame, no new text or logos, no
    warped hands or product, the right ratio. Videos come with an audio track by default; strip it if the placement
