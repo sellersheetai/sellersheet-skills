@@ -5,7 +5,7 @@ description_en: "Use when a Google Sheet is the deliverable via SellerSheet MCP:
 author: SellerSheet AI
 description: >-
   Use when a Google Sheet is the deliverable via SellerSheet MCP: read, write, format, charts, dropdowns, conditional formats, live SQL() spills, image thumbnails, a docs.google.com/spreadsheets URL. Not local .xlsx; not a multi-tab operator dashboard (sellersheet-dashboard). 中文：写入 Google 表格、表格格式化、图表、下拉菜单、SQL() 实时数据。
-version: 0.24.0
+version: 0.24.1
 metadata: {apis: [sheets, drive], pattern: Pipeline}
 ---
 
