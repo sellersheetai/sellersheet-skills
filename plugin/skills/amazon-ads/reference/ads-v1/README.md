@@ -43,3 +43,11 @@ Verified behavior of the live API (from real calls, not just the spec):
   validator alongside ENABLED/PAUSED/ARCHIVED).
 - A schema-valid ad create can still fail per-index with `PRODUCT_INELIGIBLE`
   when the product is not currently buyable.
+- Placement bid adjustment (SP): `ads_update_campaign` with
+  `optimizations.bidSettings = {bidStrategy, bidAdjustments: {placementBidAdjustments:
+  [{placement: TOP_OF_SEARCH | REST_OF_SEARCH | PRODUCT_PAGE | ..., percentage}]}}`; send
+  the current `bidStrategy` with it. An empty `placementBidAdjustments: []` does NOT
+  clear an adjustment (Amazon keeps the old value): set `percentage: 0` instead. The
+  report's placement labels differ from these enum values: `Top of Search on-Amazon` =
+  `TOP_OF_SEARCH`, `Detail Page on-Amazon` = `PRODUCT_PAGE`, `Other on-Amazon` =
+  `REST_OF_SEARCH`.
