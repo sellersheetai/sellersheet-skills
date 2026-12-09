@@ -3,7 +3,7 @@ name: video-gen
 description_zh: "生成视频、产品视频、A+视频、视频。"
 description_en: "Use to make a short AI product video from product images: an A+ video, a listing or lifestyle clip, a texture…"
 author: SellerSheet AI
-version: 0.25.0
+version: 0.26.0
 metadata: {apis: [video_gen], pattern: Gate}
 description: >-
   Use to make a short AI product video from product images: an A+ video, a listing or lifestyle clip, a texture or function shot. Picks a video option, writes the prompt the model expects, generates, polls and downloads; spend is gated. Uploading it to A+: aplus-content. 中文：生成视频、产品视频、A+视频、视频。

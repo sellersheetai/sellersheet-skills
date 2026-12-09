@@ -3,7 +3,7 @@ name: amz-listing
 description_zh: "上架新品、写listing、优化listing、标题五点描述、搜索词、变体、COSMO、Rufus。"
 description_en: "Use to write a new Amazon listing or rewrite a live one, ready for COSMO and Rufus: product facts, title,…"
 author: SellerSheet AI
-version: 0.25.0
+version: 0.26.0
 metadata: {apis: [listings, catalog, customerFeedback], pattern: Gate}
 description: >-
   Use to write a new Amazon listing or rewrite a live one, ready for COSMO and Rufus: product facts, title, bullets, description, search terms, required attributes, variations, the image and A+ plan, then publish directly or through the Publish Queue sheet. Suppressed listings: listing-health. 中文：上架新品、写listing、优化listing、标题五点描述、搜索词、变体、COSMO、Rufus。
