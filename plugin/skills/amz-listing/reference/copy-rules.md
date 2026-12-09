@@ -57,7 +57,8 @@ The brief is planning only. It is never published.
   The strongest reasons to click.
 - **Bullets.** Exactly 5. Each one is a 2–4 word benefit label, a colon, then one sentence ("Dries Before You Do: …").
   Each bullet goes outcome, then the feature that delivers it, then the proof. Across the five, cover the use moment,
-  feel or quality, practicality, versatility, and care or durability. Never restate the highlight. Answer the
+  feel or quality, practicality, versatility, and care or durability, and name the Brief's intents (activity,
+  audience, season, place) in plain words. Never restate the highlight. Answer the
   Brief's pre-empt items here: state the measured spec behind any size or fit claim.
 - **Description.** A short story of the product in use, then the details (size, quantity, parts, care). Light HTML
   is allowed.
