@@ -5,7 +5,7 @@ description_en: "Use to manage Amazon Ads (SP, SB, SD): campaigns, ad groups, ke
 author: SellerSheet AI
 description: >-
   Use to manage Amazon Ads (SP, SB, SD): campaigns, ad groups, keywords, targets, bids, budgets, negatives, bulk create, exports, change history, invoices, AMC queries, Stream performance. Not FBA (fba-inbound); days before 2026-09-01 are ads-v3-archive. 中文：亚马逊广告、广告活动、关键词、竞价、预算、否定词、AMC。
-version: 0.24.2
+version: 0.25.0
 metadata: {apis: [ads.v1, ads.sp, ads.sb, ads.sd, ads.account, ads.reports, ads.amc], pattern: Gate}
 ---
 

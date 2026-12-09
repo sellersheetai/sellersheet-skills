@@ -5,7 +5,7 @@ description_en: "Use to query the synced rpt_* warehouse (inventory, orders, ret
 author: SellerSheet AI
 description: >-
   Use to query the synced rpt_* warehouse (inventory, orders, returns, settlements, listings, Ads Stream rpt_ads_*/v_ads_*) or run on-demand report mechanics: sync schedules, request, poll, download. Not noon (noon-report-data); a report's field schema is in amazon-report/data-kiosk. 中文：报告数据、库存、订单、结算、搜索词、报告同步。
-version: 0.24.2
+version: 0.25.0
 metadata: {apis: [data, sp_api_reports], pattern: Pipeline}
 ---
 
