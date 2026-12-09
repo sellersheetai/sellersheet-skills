@@ -5,7 +5,7 @@ description_en: "Shared preflight for every SellerSheet skill: get_user_context,
 author: SellerSheet AI
 description: >-
   Shared preflight for every SellerSheet skill: get_user_context, store refs (store-CC), relaying notification and human_action, setup and troubleshooting. Read it alongside a domain skill; it performs no task by itself. 中文：SellerSheet 技能公共约定、MCP 预检、店铺引用。
-version: 0.24.2
+version: 0.25.0
 metadata: {apis: [], pattern: Reference}
 ---
 

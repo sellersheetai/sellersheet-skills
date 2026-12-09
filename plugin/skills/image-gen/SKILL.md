@@ -5,7 +5,7 @@ description_en: "Use to create or optimize Amazon listing images or A+ module im
 author: SellerSheet AI
 description: >-
   Use to create or optimize Amazon listing images or A+ module images for a SKU or variation family: main/hero, secondary, recolor variants, competitor style, main-image compliance; spend is gated. Not for A+ documents (aplus-content). 中文：出主图/副图/套图、A+模块图片、学竞品风格、改色变体图。
-version: 0.24.2
+version: 0.25.0
 metadata: {apis: [image_gen], pattern: Gate}
 ---
 

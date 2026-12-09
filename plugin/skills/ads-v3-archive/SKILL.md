@@ -5,7 +5,7 @@ description_en: "Temporary until 2026-12-31: Amazon Ads performance for days bef
 author: SellerSheet AI
 description: >-
   Temporary until 2026-12-31: Amazon Ads performance for days before 2026-09-01 from the retired v3 tables rpt_sp_*, rpt_sb_*, rpt_sd_*, their Stream column mapping, and splitting a range at 2026-09-01. Any day from 2026-09-01: report-data/amazon-ads. 中文：2026-09-01 之前的旧版广告数据。
-version: 0.24.2
+version: 0.25.0
 metadata: {apis: [data], pattern: Reference}
 ---
 
