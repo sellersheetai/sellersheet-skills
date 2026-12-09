@@ -548,7 +548,7 @@ in Amazon's NARF (North America Remote Fulfillment) program. Same SKU appears on
 per country with the quantity available for local fulfillment.
 
 Pairs with `rpt_get_afn_inventory_data`:
-- `rpt_get_afn_inventory_data.afn_fulfillable_quantity` = the pan-NA pool total ("100 units in NA")
+- `rpt_get_afn_inventory_data.quantity_available` on its `warehouse_condition_code = 'SELLABLE'` rows = the pan-NA pool total ("100 units in NA")
 - `rpt_get_afn_inventory_data_by_country.quantity_for_local_fulfillment` = how that pool splits
   per country ("70 in US local FCs, 30 in CA local FCs")
 

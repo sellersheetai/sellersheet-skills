@@ -21,7 +21,7 @@ and sign in via the browser OAuth prompt. No API key needed.
 
 If you already added a `sellersheet` MCP server manually, yours wins — the plugin's copy is
 shadowed automatically, nothing breaks. Prefer a static API key instead of OAuth? Keep your
-manual entry (dashboard → **MCP & API keys** → **Use key** renders it with the key filled in).
+manual entry (**Settings → API & MCP** → **Snippets** renders it with the key filled in).
 
 ### Keep it current
 

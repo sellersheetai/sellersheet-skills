@@ -5,7 +5,7 @@ The SellerSheet skills (`sellersheet-sheets`, `sellersheet-dashboard`, `report-d
 ## Three things you need
 
 1. **A SellerSheet account.** Free trial at [sellersheetai.com](https://sellersheetai.com).
-2. **A connection credential.** OAuth clients (Claude Desktop connectors, `codex mcp add`) need **no key** — a browser sign-in scopes access to your stores. Every other client needs an **API key** from [sellersheetai.com/dashboard](https://sellersheetai.com/dashboard) → **MCP & API keys** → **Create Key**. Treat it like a password — anyone with this key can call SP-API on your stores.
+2. **A connection credential.** OAuth clients (Claude Desktop connectors, `codex mcp add`) need **no key** — a browser sign-in scopes access to your stores. Every other client needs an **API key** from [sellersheetai.com/settings/api](https://sellersheetai.com/settings/api) (**Settings → API & MCP**) → **Create key**. Treat it like a password — anyone with this key can call SP-API on your stores.
 3. **MCP server registered in your agent.** SellerSheet MCP is a **hosted remote server** (streamable HTTP) at `https://sellersheetai.com/mcp` — there is nothing to install locally. Generic configuration shape:
 
 ```json
@@ -33,7 +33,7 @@ Per-agent registration:
 | Gemini CLI | `~/.gemini/settings.json` — `httpUrl` + `headers` |
 | Openclaw / Hermes / generic | Any MCP client with streamable-HTTP support: URL + `Authorization: Bearer` header |
 
-The dashboard's **Use key** dialog ([sellersheetai.com/dashboard](https://sellersheetai.com/dashboard) → MCP & API keys) renders a ready-to-paste snippet for each of these clients with your key filled in.
+The **Snippets** dialog on [sellersheetai.com/settings/api](https://sellersheetai.com/settings/api) (**Settings → API & MCP**) renders a ready-to-paste snippet for each of these clients with your key filled in.
 
 > **Plugin users skip the table above.** Since v0.11.0 the `sellersheet-skills` plugin (Claude Code, Codex, CodeBuddy Code) bundles a keyless remote-HTTP `.mcp.json`, so installing the plugin registers the `sellersheet` server automatically — just authenticate on first use (`/mcp` in Claude Code and CodeBuddy Code, `codex mcp login sellersheet` in Codex). A manually-added server with the same name shadows the plugin copy, so existing setups keep working unchanged. The manual table serves agents without a plugin system. (History: ≤0.5.0 bundled a broken *local stdio* server, removed in 0.5.1; v0.11.0 restores the bundle as *remote HTTP + OAuth* — nothing runs locally.)
 
@@ -85,7 +85,7 @@ The full mechanism — version resolution, the `extraKnownMarketplaces` snippet,
 | Symptom | Fix |
 |---|---|
 | Agent says "SellerSheet MCP isn't connected" right after restart | Re-check the config file is in the right path for your agent (table above). Some Claude Desktop installs use a different path on Windows than expected. |
-| `get_user_context` returns "unauthorized" | API key is wrong or has been revoked. Generate a new one at [sellersheetai.com/dashboard](https://sellersheetai.com/dashboard) → **MCP & API keys** → **Create Key**. |
+| `get_user_context` returns "unauthorized" | API key is wrong or has been revoked. Generate a new one at [sellersheetai.com/settings/api](https://sellersheetai.com/settings/api) (**Settings → API & MCP**) → **Create key**. |
 | `get_user_context` returns "tool not found" | The server wasn't registered (wrong config path or field name — e.g. Codex `config.toml` needs `http_headers`, not `headers`), or the agent wasn't restarted after the config change. |
 | `get_user_context` succeeds but says "no stores" | Connect at least one Amazon store at [sellersheetai.com/dashboard](https://sellersheetai.com/dashboard) → My Stores → Connect Amazon. |
 | Agent says skill is outdated every session even after updating | Some agents cache the skill index. Run `/skills refresh` (Claude Code) or fully restart the agent. |

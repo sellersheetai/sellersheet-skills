@@ -1,5 +1,5 @@
 {
-  "_comment_": "SellerSheet MCP is a HOSTED remote server (streamable HTTP) — there is nothing to install locally. Paste this into your agent's MCP config file, or use your agent's one-command add (see _per_agent_ below). Get an API key at https://sellersheetai.com/dashboard → MCP & API keys → Create Key.",
+  "_comment_": "SellerSheet MCP is a HOSTED remote server (streamable HTTP) — there is nothing to install locally. Paste this into your agent's MCP config file, or use your agent's one-command add (see _per_agent_ below). Get an API key at https://sellersheetai.com/settings/api (Settings → API & MCP → Create key).",
   "mcpServers": {
     "sellersheet": {
       "type": "http",
@@ -21,7 +21,7 @@
   },
   "_setup_steps_": [
     "1. Sign in at https://sellersheetai.com",
-    "2. Dashboard → MCP & API keys → Create Key (skip for OAuth clients like Claude Desktop / codex mcp add)",
+    "2. sellersheetai.com/settings/api (Settings → API & MCP) → Create key (skip for OAuth clients like Claude Desktop / codex mcp add)",
     "3. Register the server per _per_agent_ above",
     "4. Restart your agent",
     "5. Ask the agent to run get_user_context to confirm the connection"

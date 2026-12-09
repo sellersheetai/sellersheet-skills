@@ -5,7 +5,7 @@
 ## Prerequisites
 
 - Gemini CLI 0.5+
-- SellerSheet API key from [sellersheetai.com/dashboard](https://sellersheetai.com/dashboard) → **MCP & API keys** → **Create Key**
+- SellerSheet API key from [sellersheetai.com/settings/api](https://sellersheetai.com/settings/api) (**Settings → API & MCP**) → **Create key**
 
 ## Step 1: Add the MCP server
 

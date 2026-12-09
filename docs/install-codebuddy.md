@@ -43,9 +43,9 @@ Run `/mcp`, pick `sellersheet`, and complete the browser sign-in (OAuth — no A
 <details>
 <summary>Alternative: Bearer API key · 备选：使用 API key</summary>
 
-Create a key at [sellersheetai.com/dashboard](https://sellersheetai.com/dashboard) → **MCP & API keys** → **Create Key**, then:
+Create a key at [sellersheetai.com/settings/api](https://sellersheetai.com/settings/api) (**Settings → API & MCP**) → **Create key**, then:
 
-在 [sellersheetai.com/dashboard](https://sellersheetai.com/dashboard) → **MCP & API keys** → **Create Key** 创建密钥，然后执行：
+在 [sellersheetai.com/settings/api](https://sellersheetai.com/settings/api)（**设置 → API 与 MCP**）→ **创建密钥**，然后执行：
 
 ```bash
 codebuddy mcp add-json --scope user sellersheet '{"type":"http","url":"https://sellersheetai.com/mcp","headers":{"Authorization":"Bearer YOUR_API_KEY"}}'
@@ -108,7 +108,7 @@ The skill files are written in English, but every skill follows the shared rule:
 | Marketplace add fails · 添加市场失败 | Check network access to github.com; retry with `--debug` for details. · 检查能否访问 github.com；用 `--debug` 查看详细日志。 |
 | Skills installed but do not trigger · 技能已安装但不触发 | Run `/reload-plugins` or start a new session; confirm the plugin is enabled under `/plugin` → Installed. · 运行 `/reload-plugins` 或新开会话；在 `/plugin` → Installed 中确认插件已启用。 |
 | `get_user_context` not found · 找不到 `get_user_context` | The MCP server is not registered or not signed in — run `/mcp` and complete the OAuth sign-in. · MCP 服务器未注册或未登录，运行 `/mcp` 完成授权。 |
-| "unauthorized" | Sign in again via `/mcp`, or create a new key under **MCP & API keys → Create Key**. · 通过 `/mcp` 重新登录，或在 **MCP & API keys → Create Key** 新建密钥。 |
+| "unauthorized" | Sign in again via `/mcp`, or create a new key under **Settings → API & MCP → Create key**. · 通过 `/mcp` 重新登录，或在 **设置 → API 与 MCP → 创建密钥** 新建密钥。 |
 | "no stores" · 没有店铺 | Connect an Amazon store: dashboard → My Stores → Connect Amazon. · 在控制台 My Stores → Connect Amazon 连接店铺。 |
 
 ## WorkBuddy

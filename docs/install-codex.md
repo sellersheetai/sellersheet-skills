@@ -29,7 +29,7 @@ A browser window opens — sign in to SellerSheet and approve. No API key.
 <details>
 <summary>Alternative: Bearer key instead of OAuth</summary>
 
-If you prefer a static API key (from [sellersheetai.com/dashboard](https://sellersheetai.com/dashboard) → **MCP & API keys** → **Create Key**), edit `~/.codex/config.toml`:
+If you prefer a static API key (from [sellersheetai.com/settings/api](https://sellersheetai.com/settings/api) (**Settings → API & MCP**) → **Create key**), edit `~/.codex/config.toml`:
 
 ```toml
 [mcp_servers.sellersheet]

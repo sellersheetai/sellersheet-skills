@@ -45,4 +45,4 @@ In **Customize → Plugins**, turn on **Sync automatically** for the marketplace
 
 - **You can't add the marketplace or the connector**: on a Team or Enterprise plan, an Owner decides which sources members can add and adds custom connectors for the organization. Ask an Owner to add SellerSheet, then connect it with your own account.
 - **Skills work but tools don't**: the connector isn't **Connected** yet — finish Step 2.
-- **"Unauthorized" or access revoked**: select **Connect** again, or manage access at [sellersheetai.com/dashboard](https://sellersheetai.com/dashboard) → **MCP & API keys**.
+- **"Unauthorized" or access revoked**: select **Connect** again, or manage access at [sellersheetai.com/settings/api](https://sellersheetai.com/settings/api) (**Settings → API & MCP**).

@@ -91,7 +91,7 @@ PRIVATE_LOCAL=".maintainers/private-patterns.local"
 [[ -f "$PRIVATE_LOCAL" ]] && source "$PRIVATE_LOCAL"
 declare -a FORBIDDEN=(
   "@sellersheet/mcp-server"                # npm package is a 404, removed 0.5.1
-  "Settings → API"                         # dashboard page does not exist; real path: MCP & API keys
+  "MCP & API keys"                         # the old dashboard card, gone; real path: Settings → API & MCP (/settings/api), 2026-12-09
   "Stores → Connect Advertising"           # real UI: My Stores → Authorize Ads
   # -- drifted design constants purged 2026-08-15: must never reappear --
   "#10B881"

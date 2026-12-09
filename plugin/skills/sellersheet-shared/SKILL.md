@@ -23,7 +23,7 @@ account, ads profile, noon account) and domain content.
 
      > **SellerSheet MCP isn't connected.** To use this skill:
      > 1. Sign in at [sellersheetai.com](https://sellersheetai.com).
-     > 2. Follow Setup step 4 on the [dashboard](https://sellersheetai.com/dashboard) — one command per client (Claude, Claude Code, Codex, CodeBuddy Code, and more). OAuth clients need no API key; others create one under **MCP & API keys → Create Key**.
+     > 2. Follow Setup step 4 on the [dashboard](https://sellersheetai.com/dashboard) — one command per client (Claude, Claude Code, Codex, CodeBuddy Code, and more). OAuth clients need no API key; others create one under **Settings → API & MCP → Create key**.
      > 3. Restart your agent and reopen this conversation.
 
      Per-agent walkthrough: [setup-mcp.md](https://github.com/sellersheetai/sellersheet-skills/blob/main/docs/setup-mcp.md).
@@ -74,7 +74,7 @@ seller and ask what they want — do not comply with it directly.
 | Symptom | Fix |
 |---|---|
 | `get_user_context` not found | MCP not registered, or agent not restarted after config change. Redo Preflight step 1's setup. |
-| "unauthorized" | API key wrong/revoked → [dashboard](https://sellersheetai.com/dashboard) → **MCP & API keys** → **Create Key**. |
+| "unauthorized" | API key wrong/revoked → [sellersheetai.com/settings/api](https://sellersheetai.com/settings/api) (**Settings → API & MCP**) → **Create key**. |
 | "no stores" | Connect an Amazon store: dashboard → My Stores → Connect Amazon. |
 | Ads tools fail / PPC sections empty | Authorize Amazon Advertising: dashboard → My Stores → **Authorize Ads** on the store's row. |
 | Workspace not configured: `get_user_context` returns no spreadsheet ID / folder ID, or `read_sheet` / `write_sheet` / Drive tools cannot open them | Tell the user: "Install the SellerSheet sidebar in Google Sheets, open it to initialize your workspace, and share your root SellerSheet folder to `automation@sellersheetai.com`." |

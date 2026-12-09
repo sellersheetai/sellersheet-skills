@@ -105,6 +105,12 @@
       "latest_version": "0.25.0",
       "path": "plugin/skills/ads-v3-archive",
       "description": "Temporary, removed on 2026-12-31: Amazon Ads performance for days before 2026-09-01 from the retired Ads Reporting v3 tables — the 19 tables and their columns, the column map to the Marketing Stream names, the attribution windows, and how to split a date range at 2026-09-01."
+    },
+    {
+      "name": "sellersheet-api-dev",
+      "latest_version": "0.25.0",
+      "path": "plugin/skills/sellersheet-api-dev",
+      "description": "Build your own script, dashboard, approval page or sync service on the SellerSheet Tool API with an API key (Enterprise): key setup, one client module, paging, limits, safe writes, three starter projects."
     }
   ],
   "install_commands": {

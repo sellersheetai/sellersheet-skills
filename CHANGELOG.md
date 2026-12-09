@@ -9,6 +9,28 @@ Planned for upcoming releases (under review):
 - `amazon-api` — Amazon SP-API guide
 - `listing-refurbish` — FBA ASIN migration
 
+## [0.26.0] — 2026-12-09
+
+### New skill: sellersheet-api-dev
+
+- Build your own script, dashboard, approval page or sync service on the SellerSheet Tool API with an API key:
+  the Enterprise requirement and where the key is made, keeping the key out of code, one client module (Python
+  and TypeScript) with status handling, `Retry-After` and pacing, paging, warehouse first for history, safe
+  writes, the limits, browser pages, and a verify list.
+- Three starter projects: a sales dashboard from the warehouse, a restock monitor (every SKU from the
+  warehouse, the low ones confirmed live), an incremental order sync on Amazon's own watermark.
+- Checked by a fresh agent that built a restock job from the skill alone; its job ran against a live store.
+
+### Where keys are made
+
+- Every page now sends people to **Settings → API & MCP → Create key** (`sellersheetai.com/settings/api`); the
+  old dashboard card "MCP & API keys" is gone. The lint guards the old name instead of the right one.
+
+### report-data
+
+- NARF inventory: the pan-region pool is `quantity_available` on the `SELLABLE` rows of
+  `rpt_get_afn_inventory_data` (the table has no `afn_fulfillable_quantity` column).
+
 ## [0.25.0] — 2026-12-09
 
 ### amz-listing: ready for COSMO and Rufus

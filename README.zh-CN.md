@@ -64,6 +64,7 @@ AI 生图、生成文案和买家洞察按次从 SellerSheet 账户 Credits 扣�
 | **data-kiosk** | 亚马逊 SP-API Data Kiosk GraphQL 查询编写：带版本的根查询类型、数据集字段、必填参数、枚举和逐字段 `@resultRetention`，覆盖销售与流量、经济性、Vendor 分析。 |
 | **fba-inbound** | FBA 入仓全流程：先收集必要信息（发货地址、产品与箱规、承运方式、日期），再建计划、装箱、分仓方案、由你选择运输方案与送达窗口、确认、箱标、装箱单、上传物流单号、货件状态，另有刷美西仓循环。模式 A 直接用 SellerSheet FBA 表格和插件的计划工作簿（STA-Options、Inbound PL、箱标链接由服务器写入）；模式 B 不需要 SellerSheet 表格，结果输出到对话、HTML、你的表格或 Excel。除非你指定规则，否则绝不替你选方案。 |
 | **fbn-inbound** | noon FBN 入仓（ASN）全流程：可入仓 SKU、创建、加商品、封箱、由你选择仓库/日期/时段、预约、重新预约与取消，只用 MCP 工具，过程中不读写表格。每一步先检查 ASN 状态，不该执行时会说明原因。noon 的入仓 API 仅向全球卖家开放。 |
+| **sellersheet-api-dev** | 用 API 密钥（Enterprise 套餐）在 SellerSheet Tool API 上自建脚本、看板、审批页或同步程序：密钥设置、统一的客户端模块（Python 与 TypeScript）、分页、限额、安全写入，以及三个入门项目。 |
 
 另有 **`sellersheet-shared`**：所有技能引用的公共约定（MCP 预检流程、店铺引用规则、响应契约、语言规则、故障排查），随技能包自动安装。
 
@@ -75,7 +76,7 @@ AI 生图、生成文案和买家洞察按次从 SellerSheet 账户 Credits 扣�
 
 1. 一个 [sellersheetai.com](https://sellersheetai.com) 账号。
 2. 在 SellerSheet 工作区中至少连接一家亚马逊店铺。
-3. 在你的智能体中连接 **SellerSheet MCP 服务器**。它是托管的远程服务（`https://sellersheetai.com/mcp`），本地无需安装。**插件自带它**：Claude Code、Codex、CodeBuddy Code 安装插件时自动注册；Claude（claude.ai 与桌面版）在插件的 **Connectors** 标签页里连接，WorkBuddy 在 **连接器 → 自定义连接器** 里连接。几种方式都通过浏览器 OAuth 登录，无需 API key。没有插件系统的智能体需手动注册（OAuth 连接器，或在 [控制台](https://sellersheetai.com/dashboard) → **MCP & API keys** → **Create Key** 创建密钥）。详见 [docs/setup-mcp.md](./docs/setup-mcp.md)。
+3. 在你的智能体中连接 **SellerSheet MCP 服务器**。它是托管的远程服务（`https://sellersheetai.com/mcp`），本地无需安装。**插件自带它**：Claude Code、Codex、CodeBuddy Code 安装插件时自动注册；Claude（claude.ai 与桌面版）在插件的 **Connectors** 标签页里连接，WorkBuddy 在 **连接器 → 自定义连接器** 里连接。几种方式都通过浏览器 OAuth 登录，无需 API key。没有插件系统的智能体需手动注册（OAuth 连接器，或在 [sellersheetai.com/settings/api](https://sellersheetai.com/settings/api)（**设置 → API 与 MCP**）→ **创建密钥**）。详见 [docs/setup-mcp.md](./docs/setup-mcp.md)。
 
 如需看板中的广告（PPC）页签有真实数据，店铺还需授权亚马逊广告：[控制台](https://sellersheetai.com/dashboard) → My Stores → 店铺所在行的 **Authorize Ads**。未授权时广告相关区域只显示框架。
 
