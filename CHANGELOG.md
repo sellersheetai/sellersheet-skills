@@ -9,6 +9,25 @@ Planned for upcoming releases (under review):
 - `amazon-api` — Amazon SP-API guide
 - `listing-refurbish` — FBA ASIN migration
 
+## [0.25.0] — 2026-12-09
+
+### amz-listing: ready for COSMO and Rufus
+
+- The Listing Brief carries an intent map: what the product does, for which activity, who uses it, when, where and
+  with what, each with its kind and source. These are the relation types of Amazon's COSMO knowledge graph.
+- The copy says each intent in plain words, fills the product type's intent fields (uses, occasion, special
+  features, included components, care), and keeps one value per fact everywhere.
+- A question test runs before approval: the 10 questions buyers most likely ask, and where the listing answers each
+  one, since Rufus answers from the catalog, reviews and Q&A. A gap is filled from the Brief, asked or reported,
+  never guessed.
+- A compliance claim already on a live listing ("BPA free") is confirmed with the seller before it is kept; a
+  buyer complaint that contradicts a claim goes to the seller first; optimizing reads the variation family.
+- New reference `reference/cosmo-rufus.md`, with Amazon's published sources.
+
+### amazon-ads
+
+- Placement bid adjustments: an empty list leaves the old percentage in place; percentage 0 resets it.
+
 ## [0.24.2] — 2026-12-07
 
 ### Changed

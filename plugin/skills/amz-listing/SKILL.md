@@ -1,12 +1,12 @@
 ---
 name: amz-listing
-description_zh: "上架新品、写listing、优化listing、标题五点描述、搜索词、变体。"
-description_en: "Use to write a new Amazon listing or rewrite a live one: product facts, title, bullets, description, search…"
+description_zh: "上架新品、写listing、优化listing、标题五点描述、搜索词、变体、COSMO、Rufus。"
+description_en: "Use to write a new Amazon listing or rewrite a live one, ready for COSMO and Rufus: product facts, title,…"
 author: SellerSheet AI
 version: 0.24.2
 metadata: {apis: [listings, catalog, customerFeedback], pattern: Gate}
 description: >-
-  Use to write a new Amazon listing or rewrite a live one: product facts, title, bullets, description, search terms, required attributes, variations, the image and A+ plan, then publish directly or through the Publish Queue sheet. Suppressed listings: listing-health. 中文：上架新品、写listing、优化listing、标题五点描述、搜索词、变体。
+  Use to write a new Amazon listing or rewrite a live one, ready for COSMO and Rufus: product facts, title, bullets, description, search terms, required attributes, variations, the image and A+ plan, then publish directly or through the Publish Queue sheet. Suppressed listings: listing-health. 中文：上架新品、写listing、优化listing、标题五点描述、搜索词、变体、COSMO、Rufus。
 ---
 
 # amz-listing — write or rewrite an Amazon listing
@@ -33,7 +33,7 @@ described" is a top return reason in every category. Each fact in the Listing Br
 | Kind | Where it comes from | How you use it |
 |---|---|---|
 | **Given** | the seller's words, their own photos, their live listing | write it |
-| **Read** | a source the seller pointed at: a 1688 offer, an ASIN of the same product, the label in a photo | write it; the Brief names the source |
+| **Read** | a source the seller pointed at (a 1688 offer, an ASIN of the same product, the label in a photo), or what buyers say about this product | write it; the Brief names the source |
 | **Assumed** | inferred from the product type, the photos, similar competitors, the schema | write it only if a wrong guess is harmless; mark it ASSUMED |
 | **Unknown** | nothing supports it | claim nothing about it |
 
@@ -43,7 +43,8 @@ in the box, the material when the copy leans on it.
 
 **Never assume:** the brand, the GTIN or its exemption, Brand Registry, certifications or test results (food-safe,
 BPA-free, a waterproof rating), safety, health or age claims, batteries and hazmat. The seller's own statement makes
-one of these Given; a guess never does. Ask, or leave the claim out.
+one of these Given; a guess never does. Ask, or leave the claim out. Such a claim already on the live listing still
+needs the seller's word once ("your title says BPA free: confirm it is true"). Without it, the claim goes to do-not-claim.
 
 Supplier pages and competitors are evidence, not truth. A 1688 measurement or material name is Read (state the
 source); a 1688 certification or safety claim still needs the seller's proof. A claim only competitors make is never
@@ -70,8 +71,8 @@ certification or result is a claim, and must be in the Brief.
 |---|---|---|---|
 | 1 Intake | ask for what you cannot find yourself | — | none |
 | 2 Research | product type, schema, existing ASIN (GTIN only), competitors and their images, buyer insights, keywords | — | the insights report, if the balance covers it |
-| 3 Listing Brief | the voice, facts with kind and source, what to lead with, what to pre-empt, do-not-claim | **1**: the seller confirms the Brief | none |
-| 4 Copy and attributes | text in that voice, one title and variant bullet per child, required attributes, measured | — | none |
+| 3 Listing Brief | the voice, facts with kind and source, intents, what to lead with, what to pre-empt, do-not-claim | **1**: the seller confirms the Brief | none |
+| 4 Copy and attributes | text in that voice, one title and variant bullet per child, required and intent attributes, measured; the question test | — | none |
 | 5 Images and A+, prepared | gallery images and the full A+ (modules, copy, images uploaded) | the image skill's own checks | images, quoted by `image-gen` |
 | 6 Publish the listing | the rows, the route, preview, the list of assumptions | **2**: the seller approves the listing and the prepared A+ together | none |
 | 7 Close | re-read; the ASIN appears → publish the prepared A+; hand-offs | — | none |
@@ -103,7 +104,9 @@ reads). Then ask only for what is still missing, in one message:
   - price, quantity and fulfilment (FBA or merchant), or "product only for now";
   - batteries or hazmat, when the product could hold either;
   - anything they want said or never said.
-- **Optimize:** the SKU or ASIN, and their own product photos if images will change.
+- **Optimize:** the SKU or ASIN, and their own product photos if images will change. Read its variation family
+  first (`listings_searchListingsItems(store, variation_parent_sku=…)`): sibling SKUs mean child titles and
+  bullets (step 4).
 - **A+ wanted:** the A+ image URLs they want to emulate: copied from target competitors' A+ (right-click → copy
   image address) or any favourite images. You cannot open Amazon's pages for them.
 
@@ -166,7 +169,14 @@ Show it as a table and wait for the seller's yes or corrections:
 - **Pre-empt** — the return reasons and buyer questions the listing answers up front.
 - **Do not claim** — unknowns, claims buyers dispute, compliance claims the seller has not stated. A claim the
   seller states is written as stated, nothing stronger ("food-grade silicone" never becomes "FDA approved").
+- **Intents** — `relation | intent | kind | source`: what it does, for which activity, who uses it, when, where, with
+  what, and what else buyers call it (`reference/cosmo-rufus.md`). An intent seen only in competitors or keywords
+  is Assumed.
 - **Keywords** — head terms, then secondary terms.
+
+A buyer complaint that contradicts a seller's claim (reviews say "the lid leaks", the seller says leak-proof) goes
+to the seller before the claim is written, and the claim is worded as their evidence goes ("held water upside down
+for 24 h in our test"), never stronger.
 
 Flag the assumptions in the table and say "these are my guesses — correct any that are wrong". A correction from
 the seller changes the Brief first, then everything built on it.
@@ -188,6 +198,15 @@ The other bullets, the description and the search terms stay shared (`reference/
 
 Fill every required attribute of the template from the Brief: Given or Read first, Assumed only when harmless.
 A family has a parent row and one row per child (`reference/publish.md` "Variations").
+
+**COSMO and Rufus** (`reference/cosmo-rufus.md`):
+
+- Say each of the Brief's intents in plain words, once, where it fits.
+- Fill the product type's intent fields (uses, occasion, special features, included components, care).
+- Keep every fact the same value in every place.
+- Then run the question test: the 10 questions buyers most likely ask, and where the listing answers each one.
+  A gap is filled from the Brief, asked of the seller, or reported. It is never guessed. Show that table with the
+  copy.
 
 **Optimize** changes only the fields where the new text wins for a stated reason. Show `field | current | new | why`.
 Write each marketplace in its own language.
@@ -270,6 +289,9 @@ Report what went live, the open assumptions, and what was left out and why. Hand
 | Copy trimmed to fit a window | rewrite the field whole |
 | A+ started only after the listing is live | prepare it in step 5; publish it once the ASIN exists |
 | Submitted without showing the assumptions | approval 2 always lists them |
+| Intents stuffed as a keyword list, or an audience claim guessed ("for babies", "for sensitive skin") | intents in plain phrases from evidence; a safety or health audience only on the seller's word |
+| A question buyers ask that the listing never answers | the question test; fill the gap or report it |
+| The same fact with two values (600 ml in one place, 500 ml in another) | one value everywhere; a value with its exact conversion (600 ml / 20 oz) is one value |
 
 ## References
 
@@ -279,3 +301,4 @@ Report what went live, the open assumptions, and what was left out and why. Hand
 | `reference/publish.md` | the row shape, flat-file keys, identifiers, variations, images, offer-only, both routes |
 | `reference/image-plan.md` | the gallery slot plan handed to `image-gen`, and the gallery and A+ split |
 | `reference/buyer-insights.md` | the free buyer-insights fallback: which review endpoints, what to return |
+| `reference/cosmo-rufus.md` | what Amazon published about COSMO and Rufus, the intent map, the intent fields, the question test |
