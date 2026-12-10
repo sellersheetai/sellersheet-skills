@@ -9,6 +9,14 @@ Planned for upcoming releases (under review):
 - `amazon-api` — Amazon SP-API guide
 - `listing-refurbish` — FBA ASIN migration
 
+## [0.26.1] — 2026-12-10
+
+### Fixed
+
+- `aplus-content`: the rule that every A+ write tool carries `Gate: approve` is gone. SellerSheet tools no longer carry
+  gates; each tool has only the standard MCP hints (read-only, destructive), and whether to confirm first is up to you
+  and your agent.
+
 ## [0.26.0] — 2026-12-09
 
 ### New skill: sellersheet-api-dev

@@ -5,7 +5,7 @@ description_en: "Use to build your own script, dashboard, approval page or sync 
 author: SellerSheet AI
 description: >-
   Use to build your own script, dashboard, approval page or sync service on the SellerSheet Tool API with an API key: key setup, one client module, paging, limits, safe writes, starter projects. Not for using tools in chat (the domain skills). 中文：用 SellerSheet API 密钥写脚本、看板、审批页、同步程序。
-version: 0.26.0
+version: 0.26.1
 metadata: {apis: [tool_api, data], pattern: Pipeline}
 ---
 

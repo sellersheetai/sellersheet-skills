@@ -3,7 +3,7 @@ name: aplus-content
 description_zh: "A+内容、创建A+、品牌故事、关联ASIN、A+被拒。"
 description_en: "Use to manage Amazon A+ Content documents: audit what is live, create Basic/Premium A+ or Brand Story,…"
 author: SellerSheet AI
-version: 0.26.0
+version: 0.26.1
 metadata: {apis: [aplus], pattern: Gate}
 description: >-
   Use to manage Amazon A+ Content documents: audit what is live, create Basic/Premium A+ or Brand Story, update, link or unlink ASINs, submit, suspend, fix rejections or validation errors. Images themselves: image-gen. 中文：A+内容、创建A+、品牌故事、关联ASIN、A+被拒。
