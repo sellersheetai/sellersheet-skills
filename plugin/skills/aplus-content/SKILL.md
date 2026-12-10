@@ -25,8 +25,6 @@ makes them. This skill writes the document those images go into.
 - **Read before you write.** Before creating content for an ASIN, check what is live on it
   (`aplusContent_searchContentPublishRecords`). Only one document per ASIN per family (A+,
   Brand Story) is live at a time: approving a new one takes the ASIN over from the old one.
-- **Every write tool carries `Gate: approve`.** Show the document or the ASIN change and wait
-  for the user's approve, unless their own words already asked for this exact change.
 - **ASIN links are a full replacement.** `aplusContent_postContentDocumentAsinRelations` sets
   the complete set; an ASIN left out loses this content. Read the current set first and send it
   whole.
