@@ -28,7 +28,7 @@
    "label": {
     "kind": "payload",
     "column": "country_code",
-    "values": "iso2",
+    "values": "iso2_gb",
     "means": "marketplace",
     "nullable": false,
     "null_means": "unplaced"
@@ -60,7 +60,7 @@
    "db_column": "country_code",
    "amazon_header": "country-code",
    "type": "str",
-   "note": "The row's marketplace as the payload ships it (our two-letter codes (UK, AE, …)). Auto-filtered from the store suffix; do not filter manually."
+   "note": "The row's marketplace as the payload ships it (Amazon's ISO spelling — 'GB' where SellerSheet says UK). Auto-filtered from the store suffix; do not filter manually."
   },
   {
    "db_column": "longest_side",
@@ -131,7 +131,8 @@
   {
    "db_column": "storage_rate",
    "amazon_header": "storage-rate",
-   "type": "decimal"
+   "type": "decimal",
+   "note": "NULL in US, CA, Europe and Japan: read `base_rate` there."
   },
   {
    "db_column": "currency",
@@ -220,7 +221,8 @@
   {
    "db_column": "report_date",
    "amazon_header": "(injected by ingest worker)",
-   "type": "date"
+   "type": "date",
+   "note": "The end of the fetch window, not a charge date. Every fetch stores a full copy of each month it returns: per `month_of_charge` read the newest `report_date` only, never sum across them."
   },
   {
    "db_column": "charge_month",
@@ -239,6 +241,30 @@
    "amazon_header": "(infrastructure)",
    "type": "json",
    "note": "JSON of Amazon columns with no dedicated DB column (unmapped/new headers land here)."
+  },
+  {
+   "db_column": "base_rate",
+   "amazon_header": "base_rate",
+   "type": "decimal",
+   "note": "US, CA, Europe and Japan ship this base rate plus `utilization_surcharge_rate` instead of `storage_rate`, which is NULL there."
+  },
+  {
+   "db_column": "utilization_surcharge_rate",
+   "amazon_header": "utilization_surcharge_rate",
+   "type": "decimal",
+   "note": "Added to `base_rate` when the storage utilization ratio is above Amazon's threshold; 0 when no surcharge applies."
+  },
+  {
+   "db_column": "storage_utilization_ratio",
+   "amazon_header": "storage_utilization_ratio",
+   "type": "str",
+   "note": "Text, not a number: Amazon caps it as '>52'."
+  },
+  {
+   "db_column": "storage_utilization_ratio_units",
+   "amazon_header": "storage_utilization_ratio_units",
+   "type": "str",
+   "note": "'weeks'."
   }
  ],
  "example_query": {
