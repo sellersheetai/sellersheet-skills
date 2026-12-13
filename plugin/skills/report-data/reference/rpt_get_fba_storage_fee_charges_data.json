@@ -222,7 +222,7 @@
    "db_column": "report_date",
    "amazon_header": "(injected by ingest worker)",
    "type": "date",
-   "note": "The end of the fetch window, not a charge date. Every fetch stores a full copy of each month it returns: per `month_of_charge` read the newest `report_date` only, never sum across them."
+   "note": "The charge month's first day, the same as `charge_month`. Each month is stored once, so fees can be summed across months. A query returns the newest charged month by default: pass `report_date='all'` for every month. Amazon publishes a month between about the 8th and the middle of the next one."
   },
   {
    "db_column": "charge_month",
