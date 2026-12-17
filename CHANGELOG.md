@@ -14,7 +14,8 @@ Planned for upcoming releases (under review):
 - `amazon-ads` and `report-data` load about half as much text when they start. The tool tables, naming rules, budget
   recipes, Ads query recipes, listing and inventory queries and the on-demand report steps moved, unchanged, to
   `reference/` files that are read when a task needs them.
-- `amazon-ads`: your agent no longer reads a whole field catalog before each change; the tool's own schema has the fields.
+- `amazon-ads`: your agent reads the field catalog only when the tool's own schema does not show the fields, and then only
+  the section for that ad product.
 
 ## [0.26.1] — 2026-12-10
 

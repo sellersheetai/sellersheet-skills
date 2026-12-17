@@ -27,8 +27,10 @@ e.g. `ads_update_target` for a bid change) — one common-model
 surface for SP/SB/SD/ST/DSP over Amazon Ads API v1 (`/adsApi/v1/*`). Keywords,
 product targets, and ALL negatives are a single `targets` resource (`negative` flag).
 **Before composing a v1 create/update payload, read the live-verified gotchas in
-`reference/ads-v1/README.md`.** The tool's input schema already holds every field; open
-`reference/ads-v1/<entity>.md` only to see which fields one ad product takes or requires.
+`reference/ads-v1/README.md`.** Then take the fields from the tool's input schema. Some agents
+(Codex among them) cut a large schema, so `body` shows no fields: in that case, or to see which
+fields one ad product takes or requires, read that product's section of
+`reference/ads-v1/<entity>.md`. Never guess a field.
 The legacy per-product tools (`ads_sp_*`, `ads_sb_*`, `ads_sd_*`) remain for
 surfaces v1 doesn't cover: portfolios, every recommendation endpoint, exports,
 change history, brand metrics, budget rules / budget usage, and offline

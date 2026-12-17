@@ -11,8 +11,9 @@ its object. Enums with more than 15 values are listed in `ENUMS.md`.
 Generated from Amazon's official Ads API v1 OpenAPI specifications
 (https://advertising.amazon.com/API/docs/en-us/amazon-ads/1-0/apis).
 
-The tool's own input schema holds every field. Open an entity file when you need to know
-which fields one ad product takes or requires, and only that product's section: the files are long.
+Open an entity file when the tool's `body` shows no fields (some agents, Codex among them, cut a
+large schema) or when you need to know which fields one ad product takes or requires. Read only
+that product's section: the files are long.
 Read the verified behavior below before any create or update.
 
 Verified behavior of the live API (from real calls, not just the spec):
