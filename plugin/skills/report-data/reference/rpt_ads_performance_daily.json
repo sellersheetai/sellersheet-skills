@@ -20,6 +20,7 @@
    "Conversions mature over attribution_window_days and Amazon restates them for 70 days; the row follows each restatement.",
    "Names, states and bids are not here: join the rpt_ads_* entity tables, or read a v_ads_* view.",
    "Typed since 2026-11-13: combined_*, long_term_sales, branded_searches*, brand_store_page_views*, add_to_list* and product_review_page_visits*. A row written (or last rebuilt) before then has them NULL and the value in `extra` under Amazon's field id: read COALESCE(column, (extra->>'metric.<fieldId>')::numeric). A read of the old key alone, extra__metric.combinedSales and the like, misses every newer row: read the typed column, combined_sales and the like, instead.",
+   "Typed since 2026-12-21: long_term_sales30d / 60d / 90d / 180d, long_term_sales_new_to_brand_*, branded_searches_from_clicks, product_review_page_visits_from_clicks* and *_halo, add_to_list_*halo and subscribe_and_save_subscriptions*. A row written (or last rebuilt) before then has them NULL and the value in `extra` under Amazon's field id: read COALESCE(column, (extra->>'metric.<fieldId>')::numeric).",
    "matched_target (Sponsored Display's matched product) is typed since 2026-11-13; a row written (or last rebuilt) before then has it NULL and in dims_extra->>'matchedTarget.value'.",
    "Never add a Stream number to a v3 (rpt_sp_* / rpt_sb_* / rpt_sd_*) number.",
    "History still loading: a new subscription delivers the dataset's last 70 days over its first 48 hours, so earlier days may be missing until then."
@@ -982,6 +983,136 @@
   {
    "db_column": "product_review_page_visits_from_views_promoted",
    "amazon_header": "metric.productReviewPageVisitsFromViewsPromoted",
+   "type": "decimal"
+  },
+  {
+   "db_column": "long_term_sales30d",
+   "amazon_header": "metric.longTermSales30d",
+   "type": "decimal"
+  },
+  {
+   "db_column": "long_term_sales60d",
+   "amazon_header": "metric.longTermSales60d",
+   "type": "decimal"
+  },
+  {
+   "db_column": "long_term_sales90d",
+   "amazon_header": "metric.longTermSales90d",
+   "type": "decimal"
+  },
+  {
+   "db_column": "long_term_sales180d",
+   "amazon_header": "metric.longTermSales180d",
+   "type": "decimal"
+  },
+  {
+   "db_column": "long_term_sales_new_to_brand_detail_page_views",
+   "amazon_header": "metric.longTermSalesNewToBrandDetailPageViews",
+   "type": "decimal"
+  },
+  {
+   "db_column": "long_term_sales_new_to_brand_add_to_cart",
+   "amazon_header": "metric.longTermSalesNewToBrandAddToCart",
+   "type": "decimal"
+  },
+  {
+   "db_column": "long_term_sales_new_to_brand_repeat_purchases",
+   "amazon_header": "metric.longTermSalesNewToBrandRepeatPurchases",
+   "type": "decimal"
+  },
+  {
+   "db_column": "long_term_sales_new_to_brand_branded_searches",
+   "amazon_header": "metric.longTermSalesNewToBrandBrandedSearches",
+   "type": "decimal"
+  },
+  {
+   "db_column": "branded_searches_from_clicks",
+   "amazon_header": "metric.brandedSearchesFromClicks",
+   "type": "decimal"
+  },
+  {
+   "db_column": "product_review_page_visits_from_clicks",
+   "amazon_header": "metric.productReviewPageVisitsFromClicks",
+   "type": "decimal"
+  },
+  {
+   "db_column": "product_review_page_visits_from_clicks_promoted",
+   "amazon_header": "metric.productReviewPageVisitsFromClicksPromoted",
+   "type": "decimal"
+  },
+  {
+   "db_column": "product_review_page_visits_halo",
+   "amazon_header": "metric.productReviewPageVisitsHalo",
+   "type": "decimal"
+  },
+  {
+   "db_column": "product_review_page_visits_from_clicks_halo",
+   "amazon_header": "metric.productReviewPageVisitsFromClicksHalo",
+   "type": "decimal"
+  },
+  {
+   "db_column": "product_review_page_visits_from_views_halo",
+   "amazon_header": "metric.productReviewPageVisitsFromViewsHalo",
+   "type": "decimal"
+  },
+  {
+   "db_column": "add_to_list_halo",
+   "amazon_header": "metric.addToListHalo",
+   "type": "decimal"
+  },
+  {
+   "db_column": "add_to_list_from_clicks_halo",
+   "amazon_header": "metric.addToListFromClicksHalo",
+   "type": "decimal"
+  },
+  {
+   "db_column": "add_to_list_from_views_halo",
+   "amazon_header": "metric.addToListFromViewsHalo",
+   "type": "decimal"
+  },
+  {
+   "db_column": "subscribe_and_save_subscriptions",
+   "amazon_header": "metric.subscribeAndSaveSubscriptions",
+   "type": "decimal"
+  },
+  {
+   "db_column": "subscribe_and_save_subscriptions_from_clicks",
+   "amazon_header": "metric.subscribeAndSaveSubscriptionsFromClicks",
+   "type": "decimal"
+  },
+  {
+   "db_column": "subscribe_and_save_subscriptions_from_views",
+   "amazon_header": "metric.subscribeAndSaveSubscriptionsFromViews",
+   "type": "decimal"
+  },
+  {
+   "db_column": "subscribe_and_save_subscriptions_promoted",
+   "amazon_header": "metric.subscribeAndSaveSubscriptionsPromoted",
+   "type": "decimal"
+  },
+  {
+   "db_column": "subscribe_and_save_subscriptions_from_clicks_promoted",
+   "amazon_header": "metric.subscribeAndSaveSubscriptionsFromClicksPromoted",
+   "type": "decimal"
+  },
+  {
+   "db_column": "subscribe_and_save_subscriptions_from_views_promoted",
+   "amazon_header": "metric.subscribeAndSaveSubscriptionsFromViewsPromoted",
+   "type": "decimal"
+  },
+  {
+   "db_column": "subscribe_and_save_subscriptions_halo",
+   "amazon_header": "metric.subscribeAndSaveSubscriptionsHalo",
+   "type": "decimal"
+  },
+  {
+   "db_column": "subscribe_and_save_subscriptions_from_clicks_halo",
+   "amazon_header": "metric.subscribeAndSaveSubscriptionsFromClicksHalo",
+   "type": "decimal"
+  },
+  {
+   "db_column": "subscribe_and_save_subscriptions_from_views_halo",
+   "amazon_header": "metric.subscribeAndSaveSubscriptionsFromViewsHalo",
    "type": "decimal"
   }
  ]
