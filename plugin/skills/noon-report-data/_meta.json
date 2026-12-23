@@ -6,7 +6,7 @@
     "scope": "project_code (resolved from the caller's connected noon accounts; never passed)",
     "marketplace_auto_filter": true,
     "cadence": "orders, finance, fbn_aging, product_views twice daily 04:00+16:00 UTC (0 4,16 * * *); catalog export daily 03:00 UTC, one marketplace at a time ~30 min apart; FBN catalog daily 05:00 UTC",
-    "notes": "The store ref's marketplace is injected as a filter on every table with a per-row marketplace: country_code on catalog_export, fbn_aging, product_views; market_place_country_code on orders (blank-country rows excluded). finance and the FBN catalog are account-wide and NOT filtered: filter finance.marketplace (derived from contract_title NOON-XX) yourself; the FBN catalog has no marketplace. report_date='all' + the table's own date column everywhere, except the two catalogs, whose date IS report_date: report_date='latest' = the current copy (per marketplace for the catalog export)."
+    "notes": "The store ref's marketplace is injected as a filter on every table with a per-row marketplace: country_code on catalog_export, fbn_aging, product_views; market_place_country_code on orders (blank-country rows excluded). country_code on finance (derived per row from contract_title NOON-XX, else the currency). Only the FBN catalog is account-wide and NOT filtered: it has no marketplace. report_date='all' + the table's own date column everywhere, except the two catalogs, whose date IS report_date: report_date='latest' = the current copy (per marketplace for the catalog export)."
   },
   "tables": [
     {
@@ -16,7 +16,7 @@
       "cron_utc": "0 4,16 * * *",
       "is_snapshot": false,
       "strategy": "noon_export",
-      "lookback_days": 7,
+      "lookback_days": 14,
       "report_date_mode": "all",
       "marketplace_column": "market_place_country_code (auto-filtered from the store ref; blank-country rows excluded)",
       "event_date_column": "order_placed_at",
@@ -25,7 +25,7 @@
         "marketplace",
         "item_nr"
       ],
-      "description": "noon order items: status, fulfillment (is_fulfilled_by_noon), shipment_nr/awb_nr, delivery windows. marketplace = per-row country."
+      "description": "noon order items: status, fulfillment (is_fulfilled_by_noon), shipment_nr/awb_nr, delivery windows. partner_sku = the seller's own SKU (sent by noon since 2026-12-10; empty on items last updated before), sku = noon's code. marketplace = per-row country."
     },
     {
       "table": "rpt_noon_finance",
@@ -44,7 +44,7 @@
         "item_nr",
         "transaction_type"
       ],
-      "description": "Transaction View Report (Item Level): item-level finance transactions, all money VAT-inclusive numeric(16,2). Account-wide single report; marketplace derived per-row from contract_title (NOON-AE->AE, ALL when unparseable) — filter marketplace or contract_title. Sum total for net payout."
+      "description": "Transaction View Report (Item Level): item-level finance transactions, all money VAT-inclusive numeric(16,2). Account-wide single report; country_code is derived per row (contract_title NOON-AE->AE, else the currency) and marketplace is the same code (ALL when none resolves). transaction_type: order, order_update, statement_fee, payment, balance_transfer. total is signed (sales positive; fees, payouts and transfers negative): summing every type gives the unpaid balance, so group by transaction_type and currency."
     },
     {
       "table": "rpt_noon_fbn_aging",
