@@ -9,6 +9,19 @@ Planned for upcoming releases (under review):
 - `amazon-api` — Amazon SP-API guide
 - `listing-refurbish` — FBA ASIN migration
 
+## [0.27.0] — 2026-12-31
+
+### Removed
+
+- `ads-v3-archive`. The retired Ads Reporting v3 tables it described (`rpt_sp_*`, `rpt_sb_*`, `rpt_sd_*`) were
+  removed on 2026-12-31, as announced in 0.21.0. Ads performance comes from the Marketing Stream tables and views,
+  from 2026-09-01; a query that names a removed table is refused with the relation to read instead.
+
+### Changed
+
+- `amazon-ads`, `report-data`, `sellersheet-dashboard` and `sellersheet-sheets` no longer point to the archive, and
+  the Stream table references no longer warn against adding them to the v3 tables.
+
 ## [0.26.1] — 2026-12-10
 
 ### Fixed

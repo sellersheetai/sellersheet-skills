@@ -122,9 +122,8 @@ the `report-data` skill's Stream recipes): sums only, ratios computed in the tab
 - Leave `search_term = '(Other)'` out of `_raw_ppc_search_terms`; it stays in campaign totals.
 - Amazon restates conversions for 70 days, so a refresh changes recent rows: rewrite the
   window, never append to it.
-- Ads performance from 2026-09-01: the Stream tables and views; before 2026-09-01: see
-  ads-v3-archive (until 2026-12-31). Never add the two; split a range at 2026-09-01. A window
-  that reaches before 2026-09-01 starts there, with a note on the tab saying so.
+- Ads performance comes from the Stream tables and views, from 2026-09-01; no earlier days are
+  held. A window that reaches before 2026-09-01 starts there, with a note on the tab saying so.
 
 ## Column order — Image, Store, SKU, then everything else
 

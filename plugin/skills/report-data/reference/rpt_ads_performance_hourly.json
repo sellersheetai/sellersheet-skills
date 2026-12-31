@@ -23,7 +23,6 @@
    "matched_target (Sponsored Display's matched product) is typed since 2026-11-13; a row written (or last rebuilt) before then has it NULL and in dims_extra->>'matchedTarget.value'.",
    "A tombstone (is_tombstone) is a record Amazon deleted: every metric is NULL, so SUM ignores it; filter it out of row listings.",
    "Conversions mature over attribution_window_days and Amazon restates them for 70 days.",
-   "Never add a Stream number to a v3 (rpt_sp_* / rpt_sb_* / rpt_sd_*) number.",
    "For a daily or coarser grain prefer the daily tables or a v_ads_* view.",
    "History still loading: a new subscription delivers the dataset's last 70 days over its first 48 hours, so earlier days may be missing until then."
   ],

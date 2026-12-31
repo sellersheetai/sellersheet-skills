@@ -13,8 +13,7 @@
   "caveats": [
    "The daily Stream facts summed at this grain; names and states are the entity's CURRENT ones (rpt_ads_* entity tables), never a stale copy.",
    "Conversions mature over attribution_window_days and Amazon restates them for 70 days.",
-   "Ratios (ACOS, ROAS, CTR, CVR) are not stored: compute them from the sums.",
-   "Never add a Stream number to a v3 (rpt_sp_* / rpt_sb_* / rpt_sd_*) number."
+   "Ratios (ACOS, ROAS, CTR, CVR) are not stored: compute them from the sums."
   ],
   "pii": false,
   "queryable": true,
