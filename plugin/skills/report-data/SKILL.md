@@ -72,7 +72,6 @@ list_report_syncs(store='myStore-AE')
 | `no_brand_registry` | The report needs Brand Registry, which this account lacks | Enrol in Brand Registry to get this report |
 | `unsupported` | Report type genuinely unavailable for this account (e.g. seller reports on a vendor account) | Permanent — will not run. Don't ask for a retry. |
 | `backfill_complete` | A one-shot history backfill finished | Nothing — the regular schedule carries on |
-| `superseded_by_stream` | This retired v3 Ads report no longer runs: Marketing Stream replaced it | Nothing to fix, and not a failure. Ads performance comes from the Stream tables and views (below) |
 | `retired` | This sync was retired on purpose and no longer runs (the Ads negative keyword and target lists) | Nothing to fix. Read negatives live with `ads_query_target` or `ads_target_export` (the `amazon-ads` skill) |
 | `paused_by_parent` | Every marketplace of the store is inactive on the plan | Upgrade, or free a slot under My Stores → Edit Marketplaces |
 | `pending_delete` / `force_cancelled_by_delete` | The store is being removed | Nothing to fix |
@@ -239,8 +238,9 @@ relation below has its `reference/<name>.json` (columns, caveats).
 - **`(Other)` search terms** gather the terms Amazon does not name (its reporting threshold).
   In Sponsored Products they carry impressions and no clicks; in Sponsored Brands they also
   carry spend and sales. Keep them in totals, leave them out of term lists.
-- **Ads performance from 2026-09-01: the Stream tables and views; before 2026-09-01: see
-  ads-v3-archive (until 2026-12-31). Never add the two; split a range at 2026-09-01.**
+- **Ads performance comes from the Stream tables and views, from 2026-09-01. SellerSheet holds no
+  earlier days: the older v3 report tables (`rpt_sp_*`, `rpt_sb_*`, `rpt_sd_*`) were removed on
+  2026-12-31, and a query that names one is refused with the relation to read instead.**
 - Days and hours are the marketplace's own (`hour` 0–23, `weekday` 1 = Monday … 7 = Sunday).
   The store ref filters the marketplace; do not filter `country_code` or `profile_id` yourself.
 

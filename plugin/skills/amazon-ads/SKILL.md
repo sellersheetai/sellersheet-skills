@@ -4,7 +4,7 @@ description_zh: "亚马逊广告、广告活动、关键词、竞价、预算、
 description_en: "Use to manage Amazon Ads (SP, SB, SD): campaigns, ad groups, keywords, targets, bids, budgets, negatives,…"
 author: SellerSheet AI
 description: >-
-  Use to manage Amazon Ads (SP, SB, SD): campaigns, ad groups, keywords, targets, bids, budgets, negatives, bulk create, exports, change history, invoices, AMC queries, Stream performance. Not FBA (fba-inbound); days before 2026-09-01 are ads-v3-archive. 中文：亚马逊广告、广告活动、关键词、竞价、预算、否定词、AMC。
+  Use to manage Amazon Ads (SP, SB, SD): campaigns, ad groups, keywords, targets, bids, budgets, negatives, bulk create, exports, change history, invoices, AMC queries, Stream performance. Not FBA (fba-inbound). 中文：亚马逊广告、广告活动、关键词、竞价、预算、否定词、AMC。
 version: 0.26.1
 metadata: {apis: [ads.v1, ads.sp, ads.sb, ads.sd, ads.account, ads.reports, ads.amc], pattern: Gate}
 ---
@@ -102,8 +102,8 @@ it does not declare a mode. Default is interactive; autopilot is opt-in per conv
 | Last 1-2 days — may be incomplete | Warn user: Amazon attribution not yet finalized |
 | Need columns/dimensions not in synced tables, OK to wait hours | `ads_create_async_report` + `ads_get_async_report` |
 
-**Ads performance from 2026-09-01: the Stream tables and views; before 2026-09-01: see
-ads-v3-archive (until 2026-12-31). Never add the two; split a range at 2026-09-01.**
+**Ads performance comes from the Stream tables and views, from 2026-09-01. SellerSheet holds no
+earlier days: the older v3 report tables were removed on 2026-12-31.**
 
 **`query_report_data` is the default.** The offline report path (`ads_create_async_report`)
 takes 30 minutes to several hours — only use it when synced tables genuinely cannot

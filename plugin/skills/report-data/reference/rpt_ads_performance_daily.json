@@ -22,7 +22,6 @@
    "Typed since 2026-11-13: combined_*, long_term_sales, branded_searches*, brand_store_page_views*, add_to_list* and product_review_page_visits*. A row written (or last rebuilt) before then has them NULL and the value in `extra` under Amazon's field id: read COALESCE(column, (extra->>'metric.<fieldId>')::numeric). A read of the old key alone, extra__metric.combinedSales and the like, misses every newer row: read the typed column, combined_sales and the like, instead.",
    "Typed since 2026-12-21: long_term_sales30d / 60d / 90d / 180d, long_term_sales_new_to_brand_*, branded_searches_from_clicks, product_review_page_visits_from_clicks* and *_halo, add_to_list_*halo and subscribe_and_save_subscriptions*. A row written (or last rebuilt) before then has them NULL and the value in `extra` under Amazon's field id: read COALESCE(column, (extra->>'metric.<fieldId>')::numeric).",
    "matched_target (Sponsored Display's matched product) is typed since 2026-11-13; a row written (or last rebuilt) before then has it NULL and in dims_extra->>'matchedTarget.value'.",
-   "Never add a Stream number to a v3 (rpt_sp_* / rpt_sb_* / rpt_sd_*) number.",
    "History still loading: a new subscription delivers the dataset's last 70 days over its first 48 hours, so earlier days may be missing until then."
   ],
   "pii": false,
